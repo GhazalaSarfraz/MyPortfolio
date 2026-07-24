@@ -1,4 +1,4 @@
-// Ghazala Sarfraz Ultra Portfolio - JavaScript Logic & Animations
+// Ghazala Sarfraz Ultra Portfolio - JavaScript & Dynamic Animations
 document.addEventListener('DOMContentLoaded', () => {
 
   // --- Preloader Dismissal ---
@@ -6,7 +6,47 @@ document.addEventListener('DOMContentLoaded', () => {
   if (preloader) {
     setTimeout(() => {
       preloader.classList.add('hidden');
-    }, 1200);
+    }, 1000);
+  }
+
+  // --- Dynamic Typewriter Subtitle Animation ---
+  const typewriterText = document.getElementById('typewriter-target');
+  if (typewriterText) {
+    const titles = [
+      'Software Engineer & Mobile Architect',
+      'Flutter Specialist | AI & AR Developer',
+      'Full-Stack Web & Firebase Engineer',
+      'Cross-Platform App Specialist'
+    ];
+    let titleIndex = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+
+    function type() {
+      const currentTitle = titles[titleIndex];
+
+      if (isDeleting) {
+        typewriterText.textContent = currentTitle.substring(0, charIndex - 1);
+        charIndex--;
+      } else {
+        typewriterText.textContent = currentTitle.substring(0, charIndex + 1);
+        charIndex++;
+      }
+
+      let speed = isDeleting ? 40 : 80;
+
+      if (!isDeleting && charIndex === currentTitle.length) {
+        speed = 2200; // Pause at end
+        isDeleting = true;
+      } else if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        titleIndex = (titleIndex + 1) % titles.length;
+        speed = 400;
+      }
+
+      setTimeout(type, speed);
+    }
+    type();
   }
 
   // --- Interactive Particle Background Canvas ---
@@ -28,9 +68,9 @@ document.addEventListener('DOMContentLoaded', () => {
         this.x = Math.random() * width;
         this.y = Math.random() * height;
         this.size = Math.random() * 2 + 1;
-        this.speedX = (Math.random() - 0.5) * 0.8;
-        this.speedY = (Math.random() - 0.5) * 0.8;
-        this.color = Math.random() > 0.5 ? 'rgba(139, 92, 246, 0.4)' : 'rgba(6, 182, 212, 0.4)';
+        this.speedX = (Math.random() - 0.5) * 0.7;
+        this.speedY = (Math.random() - 0.5) * 0.7;
+        this.color = Math.random() > 0.5 ? 'rgba(139, 92, 246, 0.45)' : 'rgba(6, 182, 212, 0.45)';
       }
       update() {
         this.x += this.speedX;
@@ -67,8 +107,8 @@ document.addEventListener('DOMContentLoaded', () => {
           const dy = particlesArray[i].y - particlesArray[j].y;
           const distance = Math.sqrt(dx * dx + dy * dy);
 
-          if (distance < 120) {
-            ctx.strokeStyle = `rgba(139, 92, 246, ${0.15 - distance / 800})`;
+          if (distance < 110) {
+            ctx.strokeStyle = `rgba(139, 92, 246, ${0.16 - distance / 700})`;
             ctx.lineWidth = 0.8;
             ctx.beginPath();
             ctx.moveTo(particlesArray[i].x, particlesArray[i].y);
@@ -84,7 +124,7 @@ document.addEventListener('DOMContentLoaded', () => {
     animateParticles();
   }
 
-  // --- Projects Registry ---
+  // --- Projects Registry (ALL 12 PROJECTS WITH UNIQUE DISTINCTION) ---
   const projectsData = [
     {
       id: 'dress-room',
@@ -126,9 +166,9 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 'library-sys',
       title: 'Library Management System',
       category: 'cloud-db',
-      type: 'Full-Stack Mobile System',
+      type: 'Full-Stack System',
       github: 'https://github.com/GhazalaSarfraz/Library-Management-system',
-      image: 'assets/images/virtual_dress_room.png',
+      image: 'assets/images/library_app.png',
       tech: ['Flutter', 'Firebase', 'MySQL', 'REST API', 'Auth'],
       shortDesc: 'Complete library management system featuring dual Student and Admin portals for automated book issuance and inventory.',
       fullDesc: 'Robust mobile management system streamlining library operations. Features dual portal architecture with role-based access control for students and administrators.',
@@ -146,7 +186,12 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'mobile',
       type: 'GPS Tracking App',
       github: 'https://github.com/GhazalaSarfraz',
-      image: 'assets/images/prayer_app.png',
+      customCover: {
+        bg: 'linear-gradient(135deg, #059669 0%, #10b981 100%)',
+        icon: 'fa-solid fa-map-location-dot',
+        iconColor: '#ecfdf5',
+        badge: 'GPS Navigation'
+      },
       tech: ['Flutter', 'Google Maps API', 'GPS', 'Location Services'],
       shortDesc: 'Real-time GPS location tracking application with custom interactive Google Maps overlays.',
       fullDesc: 'A responsive mobile application designed for live position tracking, route visualization, and real-time GPS coordinate updates using Flutter and Google Maps API.',
@@ -180,7 +225,12 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'cloud-db',
       type: 'Auth & Task App',
       github: 'https://github.com/GhazalaSarfraz/-Flutter-Login-and-Todays-Work-Manager-App',
-      image: 'assets/images/expense_tracker.png',
+      customCover: {
+        bg: 'linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%)',
+        icon: 'fa-solid fa-list-check',
+        iconColor: '#e0e7ff',
+        badge: 'Firebase Tasks'
+      },
       tech: ['Flutter', 'Firebase Auth', 'Cloud Firestore', 'Validation'],
       shortDesc: 'Secure authentication system integrated with a daily task and work manager built on Firebase.',
       fullDesc: 'End-to-end user authentication and productivity mobile application allowing users to manage accounts securely and keep track of daily work tasks in real-time.',
@@ -197,7 +247,12 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'mobile',
       type: 'Shopping App',
       github: 'https://github.com/GhazalaSarfraz/Ecommerce-product',
-      image: 'assets/images/virtual_dress_room.png',
+      customCover: {
+        bg: 'linear-gradient(135deg, #d97706 0%, #f59e0b 100%)',
+        icon: 'fa-solid fa-bag-shopping',
+        iconColor: '#fffbe6',
+        badge: 'E-Commerce Store'
+      },
       tech: ['Flutter', 'UI/UX', 'State Management', 'Dart'],
       shortDesc: 'Modern mobile shopping application showcasing product catalogs, cart management, and sleek UI layouts.',
       fullDesc: 'An elegant e-commerce application designed with smooth screen transitions, interactive product grids, category filtering, and cart checkout preview.',
@@ -214,7 +269,12 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'utilities',
       type: 'Health Utility',
       github: 'https://github.com/GhazalaSarfraz/BMI-Calculator',
-      image: 'assets/images/expense_tracker.png',
+      customCover: {
+        bg: 'linear-gradient(135deg, #e11d48 0%, #f43f5e 100%)',
+        icon: 'fa-solid fa-heart-pulse',
+        iconColor: '#fff1f2',
+        badge: 'Health Fitness'
+      },
       tech: ['Flutter', 'Dart', 'Custom Math Widgets'],
       shortDesc: 'Health utility application that calculates Body Mass Index with category visual indicators.',
       fullDesc: 'Fast, responsive BMI calculation app providing instantaneous body mass index feedback, health recommendations, and height/weight slider controls.',
@@ -229,9 +289,14 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 'student-mgmt',
       title: 'Student Management System',
       category: 'cloud-db',
-      type: 'Academic Database App',
+      type: 'Academic Database',
       github: 'https://github.com/GhazalaSarfraz',
-      image: 'assets/images/virtual_dress_room.png',
+      customCover: {
+        bg: 'linear-gradient(135deg, #2563eb 0%, #3b82f6 100%)',
+        icon: 'fa-solid fa-user-gradient fa-graduation-cap',
+        iconColor: '#dbeafe',
+        badge: 'Academic DB'
+      },
       tech: ['Flutter', 'Firebase Firestore', 'CRUD'],
       shortDesc: 'Mobile application to manage academic student records with complete Firebase CRUD functionality.',
       fullDesc: 'Efficient student record app enabling school staff to register students, update profiles, search records, and manage academic data in real-time.',
@@ -248,7 +313,12 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'utilities',
       type: 'Security App',
       github: 'https://github.com/GhazalaSarfraz',
-      image: 'assets/images/expense_tracker.png',
+      customCover: {
+        bg: 'linear-gradient(135deg, #0284c7 0%, #06b6d4 100%)',
+        icon: 'fa-solid fa-fingerprint',
+        iconColor: '#e0f2fe',
+        badge: 'Biometric Auth'
+      },
       tech: ['Flutter', 'Local Authentication', 'Biometrics', 'Security'],
       shortDesc: 'Biometric security app using native hardware fingerprint recognition for fast user verification.',
       fullDesc: 'Enhanced mobile security application leveraging Flutter local_auth package to authenticate users via device biometric sensors.',
@@ -265,7 +335,12 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'utilities',
       type: 'Offline Notes App',
       github: 'https://github.com/GhazalaSarfraz',
-      image: 'assets/images/expense_tracker.png',
+      customCover: {
+        bg: 'linear-gradient(135deg, #78350f 0%, #92400e 100%)',
+        icon: 'fa-solid fa-note-sticky',
+        iconColor: '#fef3c7',
+        badge: 'SQLite Offline'
+      },
       tech: ['Flutter', 'SQLite', 'Offline Storage'],
       shortDesc: 'Lightweight offline note-taking mobile application with instant local database persistence.',
       fullDesc: 'Secure, offline note-taking app allowing users to write, edit, search, and store personal notes directly on device storage using SQLite.',
@@ -282,7 +357,12 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'utilities',
       type: 'Tool App',
       github: 'https://github.com/GhazalaSarfraz',
-      image: 'assets/images/prayer_app.png',
+      customCover: {
+        bg: 'linear-gradient(135deg, #475569 0%, #64748b 100%)',
+        icon: 'fa-solid fa-qrcode',
+        iconColor: '#f8fafc',
+        badge: 'QR Generator'
+      },
       tech: ['Flutter', 'QR Code SDK', 'Dart'],
       shortDesc: 'Instant QR code generator converting custom text strings and web URLs into high-res QR images.',
       fullDesc: 'Utility mobile application designed to instantly encode raw text, contact info, or website URLs into downloadable and scannable QR codes.',
@@ -324,9 +404,22 @@ document.addEventListener('DOMContentLoaded', () => {
     items.forEach(proj => {
       const card = document.createElement('div');
       card.className = 'project-card';
+
+      let coverHTML = '';
+      if (proj.image) {
+        coverHTML = `<img src="${proj.image}" alt="${proj.title}" loading="lazy" />`;
+      } else if (proj.customCover) {
+        coverHTML = `
+          <div class="project-custom-cover" style="background: ${proj.customCover.bg}">
+            <i class="${proj.customCover.icon} cover-icon" style="color: ${proj.customCover.iconColor}"></i>
+            <span class="cover-title-badge">${proj.customCover.badge}</span>
+          </div>
+        `;
+      }
+
       card.innerHTML = `
         <div class="project-img-wrapper">
-          <img src="${proj.image}" alt="${proj.title}" loading="lazy" />
+          ${coverHTML}
           <span class="project-type-tag">${proj.type}</span>
         </div>
         <div class="project-content">
@@ -449,7 +542,7 @@ document.addEventListener('DOMContentLoaded', () => {
       modalBody.innerHTML = `
         <div style="text-align: center; margin-bottom: 24px;">
           <h2 class="gradient-text" style="font-size: 2.2rem;">Ghazala Sarfraz</h2>
-          <p style="color: var(--accent-cyan); font-weight: 600;">Flutter & Mobile Application Developer</p>
+          <p style="color: var(--accent-cyan); font-weight: 600;">Software Engineer & Mobile Application Architect</p>
           <p style="color: var(--text-muted); font-size: 0.9rem;">Email: ghazalawattoo123@gmail.com | GitHub: github.com/GhazalaSarfraz</p>
         </div>
 
