@@ -1,4 +1,4 @@
-// Ghazala Sarfraz Ultra Portfolio - JavaScript Logic & Dynamic App UI Mockups
+// Ghazala Sarfraz Ultra Portfolio - JavaScript Logic & Direct Email Handler
 document.addEventListener('DOMContentLoaded', () => {
 
   // --- Preloader Dismissal ---
@@ -36,7 +36,7 @@ document.addEventListener('DOMContentLoaded', () => {
       let speed = isDeleting ? 35 : 75;
 
       if (!isDeleting && charIndex === currentTitle.length) {
-        speed = 2200; // Pause at full title
+        speed = 2200;
         isDeleting = true;
       } else if (isDeleting && charIndex === 0) {
         isDeleting = false;
@@ -123,6 +123,24 @@ document.addEventListener('DOMContentLoaded', () => {
     initParticles();
     animateParticles();
   }
+
+  // --- Email Click & Copy Handler ---
+  const emailLinks = document.querySelectorAll('.email-trigger');
+  emailLinks.forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const email = 'ghazalawattoo123@gmail.com';
+      
+      // Copy email to clipboard
+      navigator.clipboard.writeText(email).then(() => {
+        showToast('Email address copied: ghazalawattoo123@gmail.com');
+      }).catch(() => {});
+
+      // Open Gmail compose in a new browser tab
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}&su=${encodeURIComponent('Portfolio Inquiry / Project Request')}`;
+      window.open(gmailUrl, '_blank', 'noopener,noreferrer');
+    });
+  });
 
   // --- Projects Data Registry ---
   const projectsData = [
