@@ -13,10 +13,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const typewriterText = document.getElementById('typewriter-target');
   if (typewriterText) {
     const titles = [
+      'AI & Augmented Reality (AR) Developer',
       'Full-Stack Web & Mobile Engineer',
-      'Flutter & Laravel Architecture Specialist',
-      'AI & Augmented Reality App Developer',
-      'REST API & Database Systems Specialist'
+      'Flutter & Laravel Solutions Specialist',
+      'REST API & Cloud Architecture Developer'
     ];
     let titleIndex = 0;
     let charIndex = 0;
@@ -33,10 +33,10 @@ document.addEventListener('DOMContentLoaded', () => {
         charIndex++;
       }
 
-      let speed = isDeleting ? 40 : 85;
+      let speed = isDeleting ? 35 : 75;
 
       if (!isDeleting && charIndex === currentTitle.length) {
-        speed = 2200;
+        speed = 2200; // Pause at full title
         isDeleting = true;
       } else if (isDeleting && charIndex === 0) {
         isDeleting = false;
@@ -124,7 +124,7 @@ document.addEventListener('DOMContentLoaded', () => {
     animateParticles();
   }
 
-  // --- Projects Data Registry (REALISTIC APP WORKING UI PREVIEWS FOR EVERY PROJECT) ---
+  // --- Projects Data Registry ---
   const projectsData = [
     {
       id: 'dress-room',
@@ -642,19 +642,19 @@ document.addEventListener('DOMContentLoaded', () => {
       modalBody.innerHTML = `
         <div style="text-align: center; margin-bottom: 24px;">
           <h2 class="gradient-text" style="font-size: 2.2rem;">Ghazala Sarfraz</h2>
-          <p style="color: var(--accent-cyan); font-weight: 600;">Full-Stack Web & Mobile Engineer</p>
+          <p style="color: var(--accent-cyan); font-weight: 600;">AI & Augmented Reality (AR) Developer | Full-Stack Engineer</p>
           <p style="color: var(--text-muted); font-size: 0.9rem;">Email: ghazalawattoo123@gmail.com | GitHub: github.com/GhazalaSarfraz</p>
         </div>
 
         <div style="background: var(--bg-card); padding: 24px; border-radius: 14px; border: 1px solid var(--border-color); margin-bottom: 24px;">
           <h3 style="color: var(--accent-purple); margin-bottom: 10px;">Executive Summary</h3>
           <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 16px;">
-            Full-Stack Software Engineer with expertise in Flutter mobile development, Laravel PHP web platforms, RESTful APIs, MySQL/SQLite database architecture, and AI/AR integrations. Creator of 10+ production-grade applications.
+            Full-Stack Software Engineer with expertise in AI & Augmented Reality (AR), Flutter mobile development, Laravel PHP web platforms, RESTful APIs, MySQL/Oracle database architecture, and RunPod GPU AI inference servers. Creator of 10+ production-grade applications.
           </p>
 
           <h3 style="color: var(--accent-purple); margin-bottom: 10px;">Tech Stack</h3>
           <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 16px;">
-            Flutter, Dart, Laravel, PHP, MySQL, SQLite, Oracle, Node.js, React.js, Python, JavaScript, HTML5, CSS3, Firebase, cPanel, Postman, Git.
+            AI & AR, Flutter, Dart, Laravel, PHP, RunPod GPU, RTX 3090, PyTorch, Jupyter Notebook, FastAPI, MySQL, SQLite, Oracle, Node.js, React.js, Python, JavaScript, HTML5, CSS3, Firebase, cPanel, Postman, Git.
           </p>
 
           <h3 style="color: var(--accent-purple); margin-bottom: 10px;">Experience & Certifications</h3>
