@@ -427,7 +427,7 @@ h1, h2, h3, h4 {
   transform: translateY(-4px);
 }
 
-/* Avatar Ring Container */
+/* User Real Photo Portrait Frame Container */
 .hero-avatar-container {
   position: relative;
   display: flex;
@@ -436,27 +436,27 @@ h1, h2, h3, h4 {
 
 .avatar-wrapper-luxury {
   position: relative;
-  width: 350px;
-  height: 350px;
-  border-radius: 50%;
-  padding: 8px;
+  width: 340px;
+  height: 420px;
+  border-radius: 32px;
+  padding: 6px;
   margin: 0 auto;
-  box-shadow: var(--shadow-glow);
+  box-shadow: 0 0 50px rgba(139, 92, 246, 0.45);
 }
 
 .avatar-wrapper-luxury::before {
   content: '';
   position: absolute;
   inset: -6px;
-  border-radius: 50%;
+  border-radius: 36px;
   background: var(--gradient-neon);
-  animation: spinGlow 8s linear infinite;
+  animation: pulseBorder 4s ease-in-out infinite alternate;
   z-index: 0;
 }
 
-@keyframes spinGlow {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
+@keyframes pulseBorder {
+  0% { opacity: 0.7; filter: blur(4px); }
+  100% { opacity: 1; filter: blur(10px); }
 }
 
 .avatar-img-luxury {
@@ -465,8 +465,8 @@ h1, h2, h3, h4 {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 50%;
-  border: 4px solid var(--bg-primary);
+  border-radius: 28px;
+  border: 3px solid var(--bg-primary);
 }
 
 .tech-badge-floating {
@@ -485,8 +485,8 @@ h1, h2, h3, h4 {
   gap: 10px;
   box-shadow: var(--shadow-card);
 }
-.tb-1 { top: -10px; left: -25px; }
-.tb-2 { bottom: 10px; right: -30px; }
+.tb-1 { top: -15px; left: -25px; }
+.tb-2 { bottom: 15px; right: -30px; }
 
 /* About Section */
 .about { padding: 100px 0; }
@@ -549,7 +549,7 @@ h1, h2, h3, h4 {
   letter-spacing: 0.5px;
 }
 
-/* --- INFINITE DYNAMIC MARQUEE SLIDERS FOR SKILLS & TECH STACK --- */
+/* Marquee Sliders */
 .marquee-section { padding: 90px 0; }
 
 .marquee-wrapper {
