@@ -1,4 +1,4 @@
-// Ghazala Sarfraz Luxury Portfolio - JavaScript Logic & Dynamic Engines
+// Ghazala Sarfraz Ultra Portfolio - JavaScript Logic & Dynamic App UI Mockups
 document.addEventListener('DOMContentLoaded', () => {
 
   // --- Preloader Dismissal ---
@@ -6,10 +6,10 @@ document.addEventListener('DOMContentLoaded', () => {
   if (preloader) {
     setTimeout(() => {
       preloader.classList.add('hidden');
-    }, 1000);
+    }, 900);
   }
 
-  // --- Typewriter Animated Titles ---
+  // --- Typewriter Animated Subtitles ---
   const typewriterText = document.getElementById('typewriter-target');
   if (typewriterText) {
     const titles = [
@@ -124,7 +124,7 @@ document.addEventListener('DOMContentLoaded', () => {
     animateParticles();
   }
 
-  // --- Projects Data (Enriched FYP Multi-Architecture Details) ---
+  // --- Projects Data Registry (REALISTIC APP WORKING UI PREVIEWS FOR EVERY PROJECT) ---
   const projectsData = [
     {
       id: 'dress-room',
@@ -203,12 +203,24 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'mobile',
       type: 'GPS Tracking App',
       github: 'https://github.com/GhazalaSarfraz',
-      customCover: {
-        bg: 'linear-gradient(135deg, #059669 0%, #10b981 100%)',
-        icon: 'fa-solid fa-map-location-dot',
-        iconColor: '#ecfdf5',
-        badge: 'GPS Navigation'
-      },
+      workingUIRender: `
+        <div class="working-ui-preview" style="background: linear-gradient(145deg, #022c22, #064e3b);">
+          <div class="ui-header-bar">
+            <span><i class="fa-solid fa-location-crosshairs" style="color: #10b981;"></i> GPS Live Tracker</span>
+            <span style="color: #10b981;">45 km/h</span>
+          </div>
+          <div class="ui-body-screen">
+            <div style="font-size: 0.75rem; color: #a7f3d0; margin-bottom: 4px;">LIVE MAP NAVIGATION</div>
+            <div style="height: 60px; background: rgba(0,0,0,0.5); border-radius: 8px; border: 1px dashed #10b981; display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 700; color: #34d399;">
+              <i class="fa-solid fa-route" style="font-size: 1.4rem;"></i> 31.5204° N, 74.3587° E
+            </div>
+            <div style="display: flex; justify-content: space-between; font-size: 0.75rem; color: #6ee7b7; margin-top: 6px;">
+              <span>Accuracy: 99.8%</span>
+              <span>Google Maps API</span>
+            </div>
+          </div>
+        </div>
+      `,
       tech: ['Flutter', 'Google Maps API', 'GPS', 'Location Services'],
       shortDesc: 'Real-time GPS location tracking application with custom interactive Google Maps overlays.',
       fullDesc: 'A responsive mobile application designed for live position tracking, route visualization, and real-time GPS coordinate updates using Flutter and Google Maps API.',
@@ -242,12 +254,23 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'cloud-db',
       type: 'Auth & Task App',
       github: 'https://github.com/GhazalaSarfraz/-Flutter-Login-and-Todays-Work-Manager-App',
-      customCover: {
-        bg: 'linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%)',
-        icon: 'fa-solid fa-list-check',
-        iconColor: '#e0e7ff',
-        badge: 'Firebase Tasks'
-      },
+      workingUIRender: `
+        <div class="working-ui-preview" style="background: linear-gradient(145deg, #1e1b4b, #312e81);">
+          <div class="ui-header-bar">
+            <span><i class="fa-solid fa-user-shield" style="color: #818cf8;"></i> Work Manager Dashboard</span>
+            <span style="color: #818cf8;">Firebase Auth</span>
+          </div>
+          <div class="ui-body-screen">
+            <div style="font-size: 0.8rem; font-weight: 700; color: #e0e7ff; margin-bottom: 6px;">Today's Tasks Checklist</div>
+            <div style="display: flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.08); padding: 6px 10px; border-radius: 6px; font-size: 0.78rem; color: #a5b4fc;">
+              <i class="fa-solid fa-circle-check" style="color: #34d399;"></i> API Endpoint Deployment
+            </div>
+            <div style="display: flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.08); padding: 6px 10px; border-radius: 6px; font-size: 0.78rem; color: #a5b4fc; margin-top: 4px;">
+              <i class="fa-solid fa-circle-check" style="color: #34d399;"></i> Firestore Database Sync
+            </div>
+          </div>
+        </div>
+      `,
       tech: ['Flutter', 'Firebase Auth', 'Cloud Firestore', 'Validation'],
       shortDesc: 'Secure authentication system integrated with a daily task and work manager built on Firebase.',
       fullDesc: 'End-to-end user authentication and productivity mobile application allowing users to manage accounts securely and keep track of daily work tasks in real-time.',
@@ -264,12 +287,28 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'mobile',
       type: 'Shopping App',
       github: 'https://github.com/GhazalaSarfraz/Ecommerce-product',
-      customCover: {
-        bg: 'linear-gradient(135deg, #d97706 0%, #f59e0b 100%)',
-        icon: 'fa-solid fa-bag-shopping',
-        iconColor: '#fffbe6',
-        badge: 'E-Commerce Store'
-      },
+      workingUIRender: `
+        <div class="working-ui-preview" style="background: linear-gradient(145deg, #451a03, #78350f);">
+          <div class="ui-header-bar">
+            <span><i class="fa-solid fa-cart-shopping" style="color: #fbbf24;"></i> Fashion Store Catalog</span>
+            <span style="color: #fbbf24;">4.9 ★★★★★</span>
+          </div>
+          <div class="ui-body-screen">
+            <div style="display: flex; gap: 10px; align-items: center;">
+              <div style="width: 44px; height: 44px; border-radius: 8px; background: #fbbf24; display: flex; align-items: center; justify-content: center; color: #000; font-size: 1.2rem;">
+                <i class="fa-solid fa-shirt"></i>
+              </div>
+              <div>
+                <div style="font-size: 0.82rem; font-weight: 700; color: #fff;">Luxury Apparel Item</div>
+                <div style="font-size: 0.78rem; color: #fde68a;">$89.99 • In Stock</div>
+              </div>
+            </div>
+            <div style="margin-top: 8px; text-align: center; background: #f59e0b; color: #000; font-weight: 700; font-size: 0.75rem; padding: 4px; border-radius: 6px;">
+              Add to Shopping Cart
+            </div>
+          </div>
+        </div>
+      `,
       tech: ['Flutter', 'UI/UX', 'State Management', 'Dart'],
       shortDesc: 'Modern mobile shopping application showcasing product catalogs, cart management, and sleek UI layouts.',
       fullDesc: 'An elegant e-commerce application designed with smooth screen transitions, interactive product grids, category filtering, and cart checkout preview.',
@@ -286,12 +325,23 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'utilities',
       type: 'Health Utility',
       github: 'https://github.com/GhazalaSarfraz/BMI-Calculator',
-      customCover: {
-        bg: 'linear-gradient(135deg, #e11d48 0%, #f43f5e 100%)',
-        icon: 'fa-solid fa-heart-pulse',
-        iconColor: '#fff1f2',
-        badge: 'Health Fitness'
-      },
+      workingUIRender: `
+        <div class="working-ui-preview" style="background: linear-gradient(145deg, #4c0519, #881337);">
+          <div class="ui-header-bar">
+            <span><i class="fa-solid fa-heart-pulse" style="color: #f43f5e;"></i> Body Mass Gauge</span>
+            <span style="color: #f43f5e;">Score: 22.4</span>
+          </div>
+          <div class="ui-body-screen">
+            <div style="text-align: center;">
+              <div style="font-size: 1.3rem; font-weight: 800; color: #fb7185;">NORMAL WEIGHT</div>
+              <div style="font-size: 0.75rem; color: #fecdd3; margin-top: 4px;">Height: 175cm | Weight: 68kg</div>
+            </div>
+            <div style="height: 8px; background: rgba(255,255,255,0.2); border-radius: 4px; overflow: hidden; margin-top: 8px;">
+              <div style="width: 65%; height: 100%; background: #f43f5e;"></div>
+            </div>
+          </div>
+        </div>
+      `,
       tech: ['Flutter', 'Dart', 'Custom Math Widgets'],
       shortDesc: 'Health utility application that calculates Body Mass Index with category visual indicators.',
       fullDesc: 'Fast, responsive BMI calculation app providing instantaneous body mass index feedback, health recommendations, and height/weight slider controls.',
@@ -308,12 +358,25 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'cloud-db',
       type: 'Academic Database',
       github: 'https://github.com/GhazalaSarfraz',
-      customCover: {
-        bg: 'linear-gradient(135deg, #2563eb 0%, #3b82f6 100%)',
-        icon: 'fa-solid fa-graduation-cap',
-        iconColor: '#dbeafe',
-        badge: 'Academic DB'
-      },
+      workingUIRender: `
+        <div class="working-ui-preview" style="background: linear-gradient(145deg, #172554, #1e3a8a);">
+          <div class="ui-header-bar">
+            <span><i class="fa-solid fa-graduation-cap" style="color: #60a5fa;"></i> Student Record Portal</span>
+            <span style="color: #60a5fa;">ID: STU-8821</span>
+          </div>
+          <div class="ui-body-screen">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <div>
+                <div style="font-weight: 700; font-size: 0.85rem; color: #fff;">Academic Profile</div>
+                <div style="font-size: 0.75rem; color: #93c5fd;">Status: Active Enrolled</div>
+              </div>
+              <div style="background: #3b82f6; color: #fff; padding: 4px 10px; border-radius: 8px; font-weight: 800; font-size: 0.8rem;">
+                3.85 GPA
+              </div>
+            </div>
+          </div>
+        </div>
+      `,
       tech: ['Flutter', 'Firebase Firestore', 'CRUD'],
       shortDesc: 'Mobile application to manage academic student records with complete Firebase CRUD functionality.',
       fullDesc: 'Efficient student record app enabling school staff to register students, update profiles, search records, and manage academic data in real-time.',
@@ -330,12 +393,18 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'utilities',
       type: 'Security App',
       github: 'https://github.com/GhazalaSarfraz',
-      customCover: {
-        bg: 'linear-gradient(135deg, #0284c7 0%, #06b6d4 100%)',
-        icon: 'fa-solid fa-fingerprint',
-        iconColor: '#e0f2fe',
-        badge: 'Biometric Auth'
-      },
+      workingUIRender: `
+        <div class="working-ui-preview" style="background: linear-gradient(145deg, #0c4a6e, #0369a1);">
+          <div class="ui-header-bar">
+            <span><i class="fa-solid fa-fingerprint" style="color: #38bdf8;"></i> Biometric Security</span>
+            <span style="color: #38bdf8;">Encrypted</span>
+          </div>
+          <div class="ui-body-screen" style="align-items: center; justify-content: center; text-align: center;">
+            <i class="fa-solid fa-fingerprint" style="font-size: 2.2rem; color: #38bdf8; filter: drop-shadow(0 0 10px #38bdf8);"></i>
+            <div style="font-size: 0.78rem; font-weight: 700; color: #7dd3fc; margin-top: 6px;">FINGERPRINT VERIFIED</div>
+          </div>
+        </div>
+      `,
       tech: ['Flutter', 'Local Authentication', 'Biometrics', 'Security'],
       shortDesc: 'Biometric security app using native hardware fingerprint recognition for fast user verification.',
       fullDesc: 'Enhanced mobile security application leveraging Flutter local_auth package to authenticate users via device biometric sensors.',
@@ -352,12 +421,19 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'utilities',
       type: 'Offline Notes App',
       github: 'https://github.com/GhazalaSarfraz',
-      customCover: {
-        bg: 'linear-gradient(135deg, #78350f 0%, #92400e 100%)',
-        icon: 'fa-solid fa-note-sticky',
-        iconColor: '#fef3c7',
-        badge: 'SQLite Offline'
-      },
+      workingUIRender: `
+        <div class="working-ui-preview" style="background: linear-gradient(145deg, #451a03, #78350f);">
+          <div class="ui-header-bar">
+            <span><i class="fa-solid fa-note-sticky" style="color: #f59e0b;"></i> SQLite Offline Notes</span>
+            <span style="color: #f59e0b;">Auto-Saved</span>
+          </div>
+          <div class="ui-body-screen">
+            <div style="font-size: 0.8rem; font-weight: 700; color: #fef3c7;">Meeting Notes & Action Items</div>
+            <div style="font-size: 0.75rem; color: #fde68a; margin-top: 4px;">• SQLite local database cache enabled...</div>
+            <div style="font-size: 0.75rem; color: #fde68a;">• Instant offline CRUD notes...</div>
+          </div>
+        </div>
+      `,
       tech: ['Flutter', 'SQLite', 'Offline Storage'],
       shortDesc: 'Lightweight offline note-taking mobile application with instant local database persistence.',
       fullDesc: 'Secure, offline note-taking app allowing users to write, edit, search, and store personal notes directly on device storage using SQLite.',
@@ -374,12 +450,18 @@ document.addEventListener('DOMContentLoaded', () => {
       category: 'utilities',
       type: 'Tool App',
       github: 'https://github.com/GhazalaSarfraz',
-      customCover: {
-        bg: 'linear-gradient(135deg, #475569 0%, #64748b 100%)',
-        icon: 'fa-solid fa-qrcode',
-        iconColor: '#f8fafc',
-        badge: 'QR Generator'
-      },
+      workingUIRender: `
+        <div class="working-ui-preview" style="background: linear-gradient(145deg, #1e293b, #334155);">
+          <div class="ui-header-bar">
+            <span><i class="fa-solid fa-qrcode" style="color: #94a3b8;"></i> Instant QR Encoder</span>
+            <span style="color: #38bdf8;">Scannable</span>
+          </div>
+          <div class="ui-body-screen" style="align-items: center; justify-content: center;">
+            <i class="fa-solid fa-qrcode" style="font-size: 2.8rem; color: #ffffff; background: #000; padding: 8px; border-radius: 8px;"></i>
+            <div style="font-size: 0.75rem; color: #cbd5e1; margin-top: 4px;">Convert Text & URL to QR</div>
+          </div>
+        </div>
+      `,
       tech: ['Flutter', 'QR Code SDK', 'Dart'],
       shortDesc: 'Instant QR code generator converting custom text strings and web URLs into high-res QR images.',
       fullDesc: 'Utility mobile application designed to instantly encode raw text, contact info, or website URLs into downloadable and scannable QR codes.',
@@ -392,7 +474,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   ];
 
-  // --- Render Projects Grid ---
+  // --- Render Function ---
   const projectsGrid = document.getElementById('projects-grid');
   const filterBtns = document.querySelectorAll('.filter-btn');
   const searchInput = document.getElementById('project-search');
@@ -414,13 +496,8 @@ document.addEventListener('DOMContentLoaded', () => {
       let coverHTML = '';
       if (proj.image) {
         coverHTML = `<img src="${proj.image}" alt="${proj.title}" loading="lazy" />`;
-      } else if (proj.customCover) {
-        coverHTML = `
-          <div class="project-custom-cover" style="background: ${proj.customCover.bg}">
-            <i class="${proj.customCover.icon} cover-icon" style="color: ${proj.customCover.iconColor}"></i>
-            <span class="cover-title-badge">${proj.customCover.badge}</span>
-          </div>
-        `;
+      } else if (proj.workingUIRender) {
+        coverHTML = proj.workingUIRender;
       }
 
       card.innerHTML = `
