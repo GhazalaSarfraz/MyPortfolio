@@ -1,4 +1,4 @@
-// Ghazala Sarfraz Ultra Portfolio - JavaScript & Dynamic Animations
+// Ghazala Sarfraz Luxury Portfolio - JavaScript Logic & Dynamic Engines
 document.addEventListener('DOMContentLoaded', () => {
 
   // --- Preloader Dismissal ---
@@ -9,14 +9,14 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 1000);
   }
 
-  // --- Dynamic Typewriter Subtitle Animation ---
+  // --- Typewriter Animated Titles ---
   const typewriterText = document.getElementById('typewriter-target');
   if (typewriterText) {
     const titles = [
-      'Software Engineer & Mobile Architect',
-      'Flutter Specialist | AI & AR Developer',
-      'Full-Stack Web & Firebase Engineer',
-      'Cross-Platform App Specialist'
+      'Full-Stack Web & Mobile Engineer',
+      'Flutter & Laravel Architecture Specialist',
+      'AI & Augmented Reality App Developer',
+      'REST API & Database Systems Specialist'
     ];
     let titleIndex = 0;
     let charIndex = 0;
@@ -33,10 +33,10 @@ document.addEventListener('DOMContentLoaded', () => {
         charIndex++;
       }
 
-      let speed = isDeleting ? 40 : 80;
+      let speed = isDeleting ? 40 : 85;
 
       if (!isDeleting && charIndex === currentTitle.length) {
-        speed = 2200; // Pause at end
+        speed = 2200;
         isDeleting = true;
       } else if (isDeleting && charIndex === 0) {
         isDeleting = false;
@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
     type();
   }
 
-  // --- Interactive Particle Background Canvas ---
+  // --- Interactive Particle Background ---
   const canvas = document.getElementById('particles-canvas');
   if (canvas) {
     const ctx = canvas.getContext('2d');
@@ -124,7 +124,7 @@ document.addEventListener('DOMContentLoaded', () => {
     animateParticles();
   }
 
-  // --- Projects Registry (ALL 12 PROJECTS WITH UNIQUE DISTINCTION) ---
+  // --- Projects Data (Enriched FYP Multi-Architecture Details) ---
   const projectsData = [
     {
       id: 'dress-room',
@@ -133,15 +133,32 @@ document.addEventListener('DOMContentLoaded', () => {
       type: 'Final Year Project',
       github: 'https://github.com/GhazalaSarfraz/Virtual-Dress-Room',
       image: 'assets/images/virtual_dress_room.png',
-      tech: ['Flutter', 'AI / AR', 'Dart', 'Machine Learning', 'Computer Vision'],
-      shortDesc: 'AI-powered mobile application enabling users to virtually try on clothing using Augmented Reality before purchasing.',
-      fullDesc: 'Virtual Dress Room is an innovative AI & AR mobile application designed to solve online apparel sizing issues. It projects 3D clothing items accurately onto user video feeds in real-time.',
+      tech: ['Flutter', 'Laravel', 'RunPod GPU', 'PyTorch AI', 'MySQL', 'FastAPI'],
+      shortDesc: 'AI-powered mobile & web platform with 3-tier architecture: Flutter UI, Laravel API Gateway, and RunPod RTX 3090 GPU AI Engine.',
+      fullDesc: 'Virtual Dress Room is an enterprise-grade AI & AR virtual fitting platform. Built with a modular 3-tier architecture featuring a cross-platform Flutter app, a unified Laravel web store & admin platform, and a cloud RunPod GPU AI inference engine.',
+      architecture: [
+        {
+          name: '1️⃣ Mobile Frontend (/Mobile-App-Flutter)',
+          tech: 'Flutter, Dart',
+          desc: 'Cross-platform mobile UI enabling users to capture photos, browse apparel catalogs, select garments, and initiate virtual fitting requests.'
+        },
+        {
+          name: '2️⃣ Unified Laravel Web Platform & API Gateway (/Backend-Laravel)',
+          tech: 'Laravel (PHP), MySQL, Luxury Custom CSS, JS',
+          desc: 'Web Client (Catalog, Cart, Wishlist, Purchases, 5-Star Reviews), Admin Dashboard (Product management, review moderation, order status), and secure API Gateway to GPU server.'
+        },
+        {
+          name: '3️⃣ AI Engine & API (/RunPod-GPU-Server)',
+          tech: 'RunPod, RTX 3090 GPU, PyTorch, VirtualFit AI Model (15GB VRAM), Python FastAPI',
+          desc: 'Loads massive 15GB VirtualFit AI model into GPU VRAM for high-quality virtual try-on inference in under 30 seconds asynchronously.'
+        }
+      ],
       features: [
-        'Real-time AR clothing overlay & body tracking',
-        'AI garment recommendations based on fit',
-        '3D clothing catalog viewing & interaction',
-        'Seamless camera feed integration',
-        'Enhanced purchasing decision assistant'
+        'Real-time 3D AR clothing fitting & body alignment',
+        'RunPod GPU accelerated AI model inference (<30 seconds)',
+        'Unified Web Client with catalog, wishlist, and 5-star reviews',
+        'Comprehensive Admin Dashboard for order & inventory management',
+        'Secure API Gateway connecting Flutter, Laravel, and GPU workers'
       ]
     },
     {
@@ -293,7 +310,7 @@ document.addEventListener('DOMContentLoaded', () => {
       github: 'https://github.com/GhazalaSarfraz',
       customCover: {
         bg: 'linear-gradient(135deg, #2563eb 0%, #3b82f6 100%)',
-        icon: 'fa-solid fa-user-gradient fa-graduation-cap',
+        icon: 'fa-solid fa-graduation-cap',
         iconColor: '#dbeafe',
         badge: 'Academic DB'
       },
@@ -375,31 +392,20 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   ];
 
-  // --- Elements ---
+  // --- Render Projects Grid ---
   const projectsGrid = document.getElementById('projects-grid');
   const filterBtns = document.querySelectorAll('.filter-btn');
   const searchInput = document.getElementById('project-search');
-  const themeToggleBtn = document.getElementById('theme-toggle');
   const modalOverlay = document.getElementById('modal-overlay');
   const modalBody = document.getElementById('modal-body');
   const modalCloseBtn = document.getElementById('modal-close');
+  const themeToggleBtn = document.getElementById('theme-toggle');
   const contactForm = document.getElementById('contact-form');
   const resumeModalBtn = document.getElementById('resume-modal-btn');
 
-  // --- Render Function ---
   function renderProjects(items) {
     if (!projectsGrid) return;
     projectsGrid.innerHTML = '';
-
-    if (items.length === 0) {
-      projectsGrid.innerHTML = `
-        <div style="grid-column: 1/-1; text-align: center; padding: 50px; color: var(--text-muted);">
-          <i class="fa-solid fa-folder-open" style="font-size: 3.5rem; margin-bottom: 16px;"></i>
-          <p>No projects match your filter or search criteria.</p>
-        </div>
-      `;
-      return;
-    }
 
     items.forEach(proj => {
       const card = document.createElement('div');
@@ -451,7 +457,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   renderProjects(projectsData);
 
-  // --- Filter & Search ---
+  // --- Filtering & Search ---
   let currentFilter = 'all';
 
   function filterAndSearch() {
@@ -484,12 +490,32 @@ document.addEventListener('DOMContentLoaded', () => {
     const proj = projectsData.find(p => p.id === id);
     if (!proj) return;
 
+    let archHTML = '';
+    if (proj.architecture) {
+      archHTML = `
+        <div style="margin-bottom: 24px; background: rgba(139, 92, 246, 0.08); padding: 20px; border-radius: 14px; border: 1px solid rgba(139, 92, 246, 0.25);">
+          <h4 style="font-size: 1.15rem; margin-bottom: 14px; color: var(--accent-cyan);">
+            <i class="fa-solid fa-sitemap"></i> Modular 3-Tier Architecture Breakdown
+          </h4>
+          ${proj.architecture.map(a => `
+            <div style="margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-color);">
+              <div style="font-weight: 700; color: var(--text-heading);">${a.name}</div>
+              <div style="font-size: 0.85rem; color: var(--accent-purple); font-weight: 600; margin-bottom: 4px;">Tech: ${a.tech}</div>
+              <div style="font-size: 0.9rem; color: var(--text-muted);">${a.desc}</div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
     modalBody.innerHTML = `
       <div style="margin-bottom: 20px;">
         <span class="status-badge" style="margin-bottom: 12px;">${proj.type}</span>
         <h2 style="font-size: 2rem; margin-bottom: 12px;" class="gradient-text">${proj.title}</h2>
         <p style="color: var(--text-muted); font-size: 1.05rem; margin-bottom: 20px;">${proj.fullDesc}</p>
       </div>
+
+      ${archHTML}
 
       <div style="margin-bottom: 24px;">
         <h4 style="font-size: 1.1rem; margin-bottom: 12px; color: var(--text-heading);">
@@ -526,10 +552,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (modalOverlay) modalOverlay.classList.remove('active');
   };
 
-  if (modalCloseBtn) {
-    modalCloseBtn.addEventListener('click', closeModal);
-  }
-
+  if (modalCloseBtn) modalCloseBtn.addEventListener('click', closeModal);
   if (modalOverlay) {
     modalOverlay.addEventListener('click', (e) => {
       if (e.target === modalOverlay) closeModal();
@@ -542,22 +565,22 @@ document.addEventListener('DOMContentLoaded', () => {
       modalBody.innerHTML = `
         <div style="text-align: center; margin-bottom: 24px;">
           <h2 class="gradient-text" style="font-size: 2.2rem;">Ghazala Sarfraz</h2>
-          <p style="color: var(--accent-cyan); font-weight: 600;">Software Engineer & Mobile Application Architect</p>
+          <p style="color: var(--accent-cyan); font-weight: 600;">Full-Stack Web & Mobile Engineer</p>
           <p style="color: var(--text-muted); font-size: 0.9rem;">Email: ghazalawattoo123@gmail.com | GitHub: github.com/GhazalaSarfraz</p>
         </div>
 
         <div style="background: var(--bg-card); padding: 24px; border-radius: 14px; border: 1px solid var(--border-color); margin-bottom: 24px;">
           <h3 style="color: var(--accent-purple); margin-bottom: 10px;">Executive Summary</h3>
           <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 16px;">
-            Enthusiastic Mobile Application Developer specializing in Flutter, Firebase, AI/AR integration, and local database management (SQLite). Creator of 10+ mobile apps featuring biometric login, location services, and responsive UI.
+            Full-Stack Software Engineer with expertise in Flutter mobile development, Laravel PHP web platforms, RESTful APIs, MySQL/SQLite database architecture, and AI/AR integrations. Creator of 10+ production-grade applications.
           </p>
 
-          <h3 style="color: var(--accent-purple); margin-bottom: 10px;">Technical Stack</h3>
+          <h3 style="color: var(--accent-purple); margin-bottom: 10px;">Tech Stack</h3>
           <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 16px;">
-            Flutter, Dart, Firebase Auth & Firestore, REST APIs, SQLite, MySQL, HTML5, CSS3, JavaScript, Google Maps API, Local Biometrics, Git.
+            Flutter, Dart, Laravel, PHP, MySQL, SQLite, Oracle, Node.js, React.js, Python, JavaScript, HTML5, CSS3, Firebase, cPanel, Postman, Git.
           </p>
 
-          <h3 style="color: var(--accent-purple); margin-bottom: 10px;">Experience & Training</h3>
+          <h3 style="color: var(--accent-purple); margin-bottom: 10px;">Experience & Certifications</h3>
           <p style="font-size: 0.95rem; color: var(--text-muted);">
             • Web Design & Development Intern — TechnoHacks Solutions Pvt. Ltd. (May - Jun 2025)<br>
             • Google Foundations of Cybersecurity & Digital Marketing (Coursera)<br>
