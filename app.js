@@ -1,4 +1,4 @@
-// Ghazala Sarfraz Ultra Portfolio - JavaScript Logic & Direct Email Handler
+// Ghazala Sarfraz Ultra Portfolio - JavaScript Logic & Complete Printable CV Builder
 document.addEventListener('DOMContentLoaded', () => {
 
   // --- Preloader Dismissal ---
@@ -131,12 +131,10 @@ document.addEventListener('DOMContentLoaded', () => {
       e.preventDefault();
       const email = 'ghazalawattoo123@gmail.com';
       
-      // Copy email to clipboard
       navigator.clipboard.writeText(email).then(() => {
         showToast('Email address copied: ghazalawattoo123@gmail.com');
       }).catch(() => {});
 
-      // Open Gmail compose in a new browser tab
       const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}&su=${encodeURIComponent('Portfolio Inquiry / Project Request')}`;
       window.open(gmailUrl, '_blank', 'noopener,noreferrer');
     });
@@ -654,40 +652,124 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // --- Resume Modal ---
+  // --- Executive Printable CV Modal Builder ---
   if (resumeModalBtn) {
     resumeModalBtn.addEventListener('click', () => {
       modalBody.innerHTML = `
-        <div style="text-align: center; margin-bottom: 24px;">
-          <h2 class="gradient-text" style="font-size: 2.2rem;">Ghazala Sarfraz</h2>
-          <p style="color: var(--accent-cyan); font-weight: 600;">AI / ML Engineer | Full-Stack Software Developer</p>
-          <p style="color: var(--text-muted); font-size: 0.9rem;">Email: ghazalawattoo123@gmail.com | GitHub: github.com/GhazalaSarfraz</p>
-        </div>
+        <div class="cv-document">
+          <!-- Header with Profile Photo & Contact Details -->
+          <div style="display: flex; gap: 24px; align-items: center; border-bottom: 2px solid var(--accent-purple); padding-bottom: 20px; margin-bottom: 24px; flex-wrap: wrap;">
+            <img src="assets/images/hero_avatar.png" alt="Ghazala Sarfraz Photo" style="width: 125px; height: 145px; border-radius: 18px; object-fit: cover; border: 3px solid var(--accent-purple); box-shadow: 0 4px 15px rgba(139, 92, 246, 0.4);" />
+            <div style="flex-grow: 1;">
+              <h1 style="font-size: 2.2rem; margin-bottom: 4px; font-family: 'Syne', sans-serif;" class="gradient-text">Ghazala Sarfraz</h1>
+              <div style="font-size: 1.15rem; color: var(--accent-cyan); font-weight: 700; margin-bottom: 8px;">
+                AI / ML Engineer | Full-Stack Software Developer
+              </div>
+              <div style="font-size: 0.88rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 4px;">
+                <span><i class="fa-solid fa-envelope" style="color: var(--accent-purple);"></i> ghazalawattoo123@gmail.com</span>
+                <span><i class="fa-brands fa-linkedin" style="color: var(--accent-cyan);"></i> linkedin.com/in/ghazala-sarfraz</span>
+                <span><i class="fa-brands fa-github" style="color: #fff;"></i> github.com/GhazalaSarfraz</span>
+                <span><i class="fa-solid fa-location-dot" style="color: var(--accent-pink);"></i> Remote & Onsite Available</span>
+              </div>
+            </div>
+          </div>
 
-        <div style="background: var(--bg-card); padding: 24px; border-radius: 14px; border: 1px solid var(--border-color); margin-bottom: 24px;">
-          <h3 style="color: var(--accent-purple); margin-bottom: 10px;">Executive Summary</h3>
-          <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 16px;">
-            Full-Stack Software Engineer & AI / ML Engineer specializing in machine learning pipelines, Flutter mobile development, Laravel PHP web platforms, RESTful APIs, MySQL/Oracle database architecture, and RunPod GPU AI inference servers. Creator of 10+ production-grade applications.
-          </p>
+          <!-- Professional Executive Summary -->
+          <div style="margin-bottom: 22px;">
+            <h3 class="cv-section-title" style="font-size: 1.2rem; color: var(--accent-purple); border-bottom: 1px solid var(--border-color); padding-bottom: 6px; margin-bottom: 10px;">
+              <i class="fa-solid fa-user-gear"></i> Professional Executive Summary
+            </h3>
+            <p style="font-size: 0.94rem; color: var(--text-main); line-height: 1.6;">
+              Results-driven <strong>AI / ML Engineer & Full-Stack Developer</strong> with hands-on experience designing machine learning pipelines, cross-platform Flutter mobile applications, Laravel PHP web platforms, RESTful APIs, and cloud GPU inference servers (RunPod RTX 3090). Architect of 10+ production-grade software solutions with strong problem-solving skills, clean code principles, and database management expertise.
+            </p>
+          </div>
 
-          <h3 style="color: var(--accent-purple); margin-bottom: 10px;">Tech Stack</h3>
-          <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 16px;">
-            AI / ML, PyTorch, Python, RunPod GPU, RTX 3090, Jupyter Notebook, FastAPI, Flutter, Dart, Laravel, PHP, MySQL, SQLite, Oracle, Node.js, React.js, JavaScript, HTML5, CSS3, Firebase, cPanel, Postman, Git.
-          </p>
+          <!-- Core Technical Skills -->
+          <div style="margin-bottom: 22px;">
+            <h3 class="cv-section-title" style="font-size: 1.2rem; color: var(--accent-purple); border-bottom: 1px solid var(--border-color); padding-bottom: 6px; margin-bottom: 10px;">
+              <i class="fa-solid fa-laptop-code"></i> Technical Competencies & Tech Stack
+            </h3>
+            <div style="font-size: 0.92rem; color: var(--text-main); line-height: 1.8;">
+              • <strong>AI / ML & Cloud GPU:</strong> Python, PyTorch, RunPod GPU (NVIDIA RTX 3090), Machine Learning Models, Jupyter Notebook, FastAPI, cPanel Hosting.<br>
+              • <strong>Mobile & Web Development:</strong> Flutter, Dart, Laravel (PHP), React.js, Node.js, JavaScript, HTML5, CSS3.<br>
+              • <strong>Databases & APIs:</strong> MySQL, SQLite, Oracle DB, Firebase Firestore, RESTful APIs, Postman Integration.<br>
+              • <strong>Software Engineering Tools:</strong> Git, GitHub, Version Control, Debugging, Android Studio, VS Code.
+            </div>
+          </div>
 
-          <h3 style="color: var(--accent-purple); margin-bottom: 10px;">Experience & Certifications</h3>
-          <p style="font-size: 0.95rem; color: var(--text-muted);">
-            • Web Design & Development Intern — TechnoHacks Solutions Pvt. Ltd. (May - Jun 2025)<br>
-            • Google Foundations of Cybersecurity & Digital Marketing (Coursera)<br>
-            • HP LIFE AI & Cybersecurity Certifications (2025)
-          </p>
-        </div>
+          <!-- Key Projects Showcase -->
+          <div style="margin-bottom: 22px;">
+            <h3 class="cv-section-title" style="font-size: 1.2rem; color: var(--accent-purple); border-bottom: 1px solid var(--border-color); padding-bottom: 6px; margin-bottom: 10px;">
+              <i class="fa-solid fa-diagram-project"></i> Key Engineering Projects
+            </h3>
+            <div style="margin-bottom: 10px;">
+              <strong style="color: var(--accent-cyan); font-size: 0.98rem;">1. Virtual Dress Room (Final Year Project - 3-Tier Architecture)</strong>
+              <div style="font-size: 0.88rem; color: var(--text-muted);">
+                Architected an enterprise AI/AR mobile & web fitting system connecting Flutter UI, Laravel API Gateway, and RunPod RTX 3090 PyTorch GPU inference engine (&lt;30s speed).
+              </div>
+            </div>
+            <div style="margin-bottom: 10px;">
+              <strong style="color: var(--accent-cyan); font-size: 0.98rem;">2. Prayer App (Islamic Mobile Suite)</strong>
+              <div style="font-size: 0.88rem; color: var(--text-muted);">
+                Built with Flutter, Firebase, & Google Maps API. Features GPS prayer schedules, monthly calendar, digital Qibla compass, and nearby mosque locator.
+              </div>
+            </div>
+            <div style="margin-bottom: 10px;">
+              <strong style="color: var(--accent-cyan); font-size: 0.98rem;">3. Library Management System</strong>
+              <div style="font-size: 0.88rem; color: var(--text-muted);">
+                Full-Stack management system with dual Student & Admin portals, book issuance tracking, and MySQL database CRUD operations.
+              </div>
+            </div>
+            <div style="margin-bottom: 10px;">
+              <strong style="color: var(--accent-cyan); font-size: 0.98rem;">4. Location Tracker, Expense Tracker, Ecommerce & Biometric Security Apps</strong>
+              <div style="font-size: 0.88rem; color: var(--text-muted);">
+                Engineered responsive mobile applications with SQLite local databases, live GPS route overlays, and local hardware fingerprint authentication.
+              </div>
+            </div>
+          </div>
 
-        <div style="display: flex; justify-content: center; gap: 16px;">
-          <button class="btn btn-primary" onclick="window.print()">
-            <i class="fa-solid fa-print"></i> Print / Save PDF Resume
-          </button>
-          <button class="btn btn-outline" onclick="closeModal()">Close</button>
+          <!-- Work Experience -->
+          <div style="margin-bottom: 22px;">
+            <h3 class="cv-section-title" style="font-size: 1.2rem; color: var(--accent-purple); border-bottom: 1px solid var(--border-color); padding-bottom: 6px; margin-bottom: 10px;">
+              <i class="fa-solid fa-briefcase"></i> Work Experience
+            </h3>
+            <div style="margin-bottom: 10px;">
+              <div style="display: flex; justify-content: space-between; flex-wrap: wrap;">
+                <strong style="font-size: 0.98rem;">Web Design & Development Intern</strong>
+                <span style="font-size: 0.85rem; color: var(--accent-cyan); font-weight: 600;">TechnoHacks Solutions Pvt. Ltd. (May 2025 – Jun 2025)</span>
+              </div>
+              <div style="font-size: 0.88rem; color: var(--text-muted);">Contributed to real-world web design tasks, refined front-end user interfaces, and optimized layout responsiveness using HTML, CSS, and JS.</div>
+            </div>
+            <div>
+              <div style="display: flex; justify-content: space-between; flex-wrap: wrap;">
+                <strong style="font-size: 0.98rem;">AI / ML, Web & Mobile Developer</strong>
+                <span style="font-size: 0.85rem; color: var(--accent-cyan); font-weight: 600;">Academic & Freelance (2024 – Present)</span>
+              </div>
+              <div style="font-size: 0.88rem; color: var(--text-muted);">Engineered 10+ production applications spanning Flutter mobile apps, Laravel web portals, REST APIs, and RunPod GPU AI inference servers.</div>
+            </div>
+          </div>
+
+          <!-- Certifications & Training -->
+          <div style="margin-bottom: 24px;">
+            <h3 class="cv-section-title" style="font-size: 1.2rem; color: var(--accent-purple); border-bottom: 1px solid var(--border-color); padding-bottom: 6px; margin-bottom: 10px;">
+              <i class="fa-solid fa-award"></i> Training & Certifications
+            </h3>
+            <div style="font-size: 0.9rem; color: var(--text-main); line-height: 1.7;">
+              • <strong>Google Foundations of Cybersecurity</strong> — Coursera<br>
+              • <strong>Google Foundations of Digital Marketing & E-commerce</strong> — Coursera<br>
+              • <strong>AI for Beginners</strong> — HP LIFE (Apr 2025)<br>
+              • <strong>Cybersecurity Awareness</strong> — HP LIFE (May 2025)<br>
+              • <strong>MS Office Course Certification</strong> (Word, Excel, PowerPoint)
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="cv-no-print" style="display: flex; justify-content: center; gap: 16px; border-top: 1px solid var(--border-color); padding-top: 20px;">
+            <button class="btn btn-primary" onclick="window.print()">
+              <i class="fa-solid fa-print"></i> Print / Save PDF Resume
+            </button>
+            <button class="btn btn-outline" onclick="closeModal()">Close</button>
+          </div>
         </div>
       `;
       modalOverlay.classList.add('active');
