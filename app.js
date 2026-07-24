@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const typewriterText = document.getElementById('typewriter-target');
   if (typewriterText) {
     const titles = [
-      'AI & Augmented Reality (AR) Developer',
+      'AI / ML Engineer',
       'Full-Stack Web & Mobile Engineer',
       'Flutter & Laravel Solutions Specialist',
       'REST API & Cloud Architecture Developer'
@@ -153,7 +153,7 @@ document.addEventListener('DOMContentLoaded', () => {
       image: 'assets/images/virtual_dress_room.png',
       tech: ['Flutter', 'Laravel', 'RunPod GPU', 'PyTorch AI', 'MySQL', 'FastAPI'],
       shortDesc: 'AI-powered mobile & web platform with 3-tier architecture: Flutter UI, Laravel API Gateway, and RunPod RTX 3090 GPU AI Engine.',
-      fullDesc: 'Virtual Dress Room is an enterprise-grade AI & AR virtual fitting platform. Built with a modular 3-tier architecture featuring a cross-platform Flutter app, a unified Laravel web store & admin platform, and a cloud RunPod GPU AI inference engine.',
+      fullDesc: 'Virtual Dress Room is an enterprise-grade AI virtual fitting platform. Built with a modular 3-tier architecture featuring a cross-platform Flutter app, a unified Laravel web store & admin platform, and a cloud RunPod GPU AI inference engine.',
       architecture: [
         {
           name: '1️⃣ Mobile Frontend (/Mobile-App-Flutter)',
@@ -172,7 +172,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       ],
       features: [
-        'Real-time 3D AR clothing fitting & body alignment',
+        'Real-time virtual clothing fitting & body alignment',
         'RunPod GPU accelerated AI model inference (<30 seconds)',
         'Unified Web Client with catalog, wishlist, and 5-star reviews',
         'Comprehensive Admin Dashboard for order & inventory management',
@@ -660,19 +660,19 @@ document.addEventListener('DOMContentLoaded', () => {
       modalBody.innerHTML = `
         <div style="text-align: center; margin-bottom: 24px;">
           <h2 class="gradient-text" style="font-size: 2.2rem;">Ghazala Sarfraz</h2>
-          <p style="color: var(--accent-cyan); font-weight: 600;">AI & Augmented Reality (AR) Developer | Full-Stack Engineer</p>
+          <p style="color: var(--accent-cyan); font-weight: 600;">AI / ML Engineer | Full-Stack Software Developer</p>
           <p style="color: var(--text-muted); font-size: 0.9rem;">Email: ghazalawattoo123@gmail.com | GitHub: github.com/GhazalaSarfraz</p>
         </div>
 
         <div style="background: var(--bg-card); padding: 24px; border-radius: 14px; border: 1px solid var(--border-color); margin-bottom: 24px;">
           <h3 style="color: var(--accent-purple); margin-bottom: 10px;">Executive Summary</h3>
           <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 16px;">
-            Full-Stack Software Engineer with expertise in AI & Augmented Reality (AR), Flutter mobile development, Laravel PHP web platforms, RESTful APIs, MySQL/Oracle database architecture, and RunPod GPU AI inference servers. Creator of 10+ production-grade applications.
+            Full-Stack Software Engineer & AI / ML Engineer specializing in machine learning pipelines, Flutter mobile development, Laravel PHP web platforms, RESTful APIs, MySQL/Oracle database architecture, and RunPod GPU AI inference servers. Creator of 10+ production-grade applications.
           </p>
 
           <h3 style="color: var(--accent-purple); margin-bottom: 10px;">Tech Stack</h3>
           <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 16px;">
-            AI & AR, Flutter, Dart, Laravel, PHP, RunPod GPU, RTX 3090, PyTorch, Jupyter Notebook, FastAPI, MySQL, SQLite, Oracle, Node.js, React.js, Python, JavaScript, HTML5, CSS3, Firebase, cPanel, Postman, Git.
+            AI / ML, PyTorch, Python, RunPod GPU, RTX 3090, Jupyter Notebook, FastAPI, Flutter, Dart, Laravel, PHP, MySQL, SQLite, Oracle, Node.js, React.js, JavaScript, HTML5, CSS3, Firebase, cPanel, Postman, Git.
           </p>
 
           <h3 style="color: var(--accent-purple); margin-bottom: 10px;">Experience & Certifications</h3>
