@@ -549,89 +549,98 @@ h1, h2, h3, h4 {
   letter-spacing: 0.5px;
 }
 
-/* --- Aneeqa Style Floating Pill Badges for Technical Skills --- */
-.skills-pills-section { padding: 90px 0; }
+/* --- INFINITE DYNAMIC MARQUEE SLIDERS FOR SKILLS & TECH STACK --- */
+.marquee-section { padding: 90px 0; }
 
-.skills-pills-container {
+.marquee-wrapper {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  padding: 14px 0;
+  mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+}
+
+.marquee-track {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 14px;
-  max-width: 1000px;
-  margin: 0 auto;
+  gap: 20px;
+  width: max-content;
+  animation: marqueeLeft 30s linear infinite;
+}
+
+.marquee-track-reverse {
+  animation: marqueeRight 35s linear infinite;
+}
+
+.marquee-wrapper:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes marqueeLeft {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes marqueeRight {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
 }
 
 .skill-pill-badge {
-  padding: 12px 24px;
-  border-radius: 30px;
-  background: rgba(15, 23, 42, 0.7);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  color: var(--text-heading);
-  font-size: 0.95rem;
-  font-weight: 600;
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
-  transition: var(--transition-normal);
-  cursor: pointer;
-}
-
-.skill-pill-badge i {
-  color: var(--accent-purple);
-  font-size: 1.1rem;
-  transition: transform 0.3s ease;
-}
-
-.skill-pill-badge:hover {
-  border-color: var(--accent-cyan);
-  background: rgba(139, 92, 246, 0.15);
-  transform: translateY(-4px) scale(1.03);
-  box-shadow: 0 8px 25px rgba(6, 182, 212, 0.3);
-  color: #ffffff;
-}
-
-.skill-pill-badge:hover i {
-  color: var(--accent-cyan);
-  transform: scale(1.2);
-}
-
-/* --- Aneeqa Style Animated Floating Tech Badges (No Big Boxes!) --- */
-.tech-pills-section { padding: 90px 0; }
-
-.tech-pills-container {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 16px;
-  max-width: 1050px;
-  margin: 0 auto;
-}
-
-.tech-pill-item {
   padding: 14px 28px;
   border-radius: 40px;
-  background: var(--bg-card);
-  border: 1px solid var(--border-color);
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
   color: var(--text-heading);
-  font-size: 1rem;
-  font-weight: 700;
+  font-size: 0.98rem;
+  font-weight: 600;
   display: inline-flex;
   align-items: center;
   gap: 12px;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
   transition: var(--transition-normal);
-  animation: floatPill 5s ease-in-out infinite alternate;
+  cursor: pointer;
+  white-space: nowrap;
 }
 
-@keyframes floatPill {
-  0% { transform: translateY(0px); }
-  100% { transform: translateY(-6px); }
+.skill-pill-badge i {
+  color: var(--accent-purple);
+  font-size: 1.15rem;
+  transition: transform 0.3s ease;
+}
+
+.skill-pill-badge:hover {
+  border-color: var(--accent-cyan);
+  background: rgba(139, 92, 246, 0.2);
+  color: #ffffff;
+  transform: scale(1.08);
+  box-shadow: 0 10px 30px rgba(6, 182, 212, 0.4);
+}
+
+.skill-pill-badge:hover i {
+  color: var(--accent-cyan);
+  transform: scale(1.25);
+}
+
+.tech-pill-item {
+  padding: 14px 30px;
+  border-radius: 40px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-heading);
+  font-size: 1.02rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  transition: var(--transition-normal);
+  white-space: nowrap;
 }
 
 .tech-pill-item i {
-  font-size: 1.6rem;
+  font-size: 1.65rem;
   transition: transform 0.3s ease;
 }
 
@@ -639,12 +648,12 @@ h1, h2, h3, h4 {
   border-color: var(--accent-purple);
   background: var(--gradient-primary);
   color: #ffffff;
-  transform: translateY(-8px) scale(1.06);
+  transform: scale(1.08);
   box-shadow: 0 10px 30px rgba(139, 92, 246, 0.5);
 }
 
 .tech-pill-item:hover i {
-  transform: scale(1.2) rotate(8deg);
+  transform: scale(1.25) rotate(8deg);
 }
 
 /* Services Section */
@@ -812,7 +821,6 @@ h1, h2, h3, h4 {
   transition: transform 0.5s ease;
 }
 
-/* Realistic Working UI Preview Mockups for App Cover Cards */
 .working-ui-preview {
   width: 100%;
   height: 100%;
