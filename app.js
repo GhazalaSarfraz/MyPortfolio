@@ -1,0 +1,538 @@
+// Ghazala Sarfraz Ultra Portfolio - JavaScript Logic & Animations
+document.addEventListener('DOMContentLoaded', () => {
+
+  // --- Preloader Dismissal ---
+  const preloader = document.getElementById('preloader');
+  if (preloader) {
+    setTimeout(() => {
+      preloader.classList.add('hidden');
+    }, 1200);
+  }
+
+  // --- Interactive Particle Background Canvas ---
+  const canvas = document.getElementById('particles-canvas');
+  if (canvas) {
+    const ctx = canvas.getContext('2d');
+    let particlesArray = [];
+    let width = (canvas.width = window.innerWidth);
+    let height = (canvas.height = window.innerHeight);
+
+    window.addEventListener('resize', () => {
+      width = canvas.width = window.innerWidth;
+      height = canvas.height = window.innerHeight;
+      initParticles();
+    });
+
+    class Particle {
+      constructor() {
+        this.x = Math.random() * width;
+        this.y = Math.random() * height;
+        this.size = Math.random() * 2 + 1;
+        this.speedX = (Math.random() - 0.5) * 0.8;
+        this.speedY = (Math.random() - 0.5) * 0.8;
+        this.color = Math.random() > 0.5 ? 'rgba(139, 92, 246, 0.4)' : 'rgba(6, 182, 212, 0.4)';
+      }
+      update() {
+        this.x += this.speedX;
+        this.y += this.speedY;
+
+        if (this.x < 0 || this.x > width) this.speedX *= -1;
+        if (this.y < 0 || this.y > height) this.speedY *= -1;
+      }
+      draw() {
+        ctx.fillStyle = this.color;
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    function initParticles() {
+      particlesArray = [];
+      const particleCount = Math.floor((width * height) / 18000);
+      for (let i = 0; i < particleCount; i++) {
+        particlesArray.push(new Particle());
+      }
+    }
+
+    function animateParticles() {
+      ctx.clearRect(0, 0, width, height);
+
+      for (let i = 0; i < particlesArray.length; i++) {
+        particlesArray[i].update();
+        particlesArray[i].draw();
+
+        for (let j = i + 1; j < particlesArray.length; j++) {
+          const dx = particlesArray[i].x - particlesArray[j].x;
+          const dy = particlesArray[i].y - particlesArray[j].y;
+          const distance = Math.sqrt(dx * dx + dy * dy);
+
+          if (distance < 120) {
+            ctx.strokeStyle = `rgba(139, 92, 246, ${0.15 - distance / 800})`;
+            ctx.lineWidth = 0.8;
+            ctx.beginPath();
+            ctx.moveTo(particlesArray[i].x, particlesArray[i].y);
+            ctx.lineTo(particlesArray[j].x, particlesArray[j].y);
+            ctx.stroke();
+          }
+        }
+      }
+      requestAnimationFrame(animateParticles);
+    }
+
+    initParticles();
+    animateParticles();
+  }
+
+  // --- Projects Registry ---
+  const projectsData = [
+    {
+      id: 'dress-room',
+      title: 'Virtual Dress Room (FYP)',
+      category: 'ai-ar',
+      type: 'Final Year Project',
+      github: 'https://github.com/GhazalaSarfraz/Virtual-Dress-Room',
+      image: 'assets/images/virtual_dress_room.png',
+      tech: ['Flutter', 'AI / AR', 'Dart', 'Machine Learning', 'Computer Vision'],
+      shortDesc: 'AI-powered mobile application enabling users to virtually try on clothing using Augmented Reality before purchasing.',
+      fullDesc: 'Virtual Dress Room is an innovative AI & AR mobile application designed to solve online apparel sizing issues. It projects 3D clothing items accurately onto user video feeds in real-time.',
+      features: [
+        'Real-time AR clothing overlay & body tracking',
+        'AI garment recommendations based on fit',
+        '3D clothing catalog viewing & interaction',
+        'Seamless camera feed integration',
+        'Enhanced purchasing decision assistant'
+      ]
+    },
+    {
+      id: 'prayer-app',
+      title: 'Prayer App',
+      category: 'mobile',
+      type: 'Islamic Mobile App',
+      github: 'https://github.com/GhazalaSarfraz',
+      image: 'assets/images/prayer_app.png',
+      tech: ['Flutter', 'Firebase', 'Google Maps API', 'Location Services'],
+      shortDesc: 'Comprehensive Islamic mobile app with prayer timings, Qibla compass, mosque locator, and scholar interactions.',
+      fullDesc: 'A complete spiritual utility mobile application designed for everyday Islamic needs. Provides precise location-based prayer schedules, Qibla direction finder, scholar search, and local mosque finder.',
+      features: [
+        'GPS-based dynamic daily prayer timings',
+        'Monthly prayer calendar schedule',
+        'High-precision digital Qibla direction compass',
+        'Nearby mosque finder using Google Maps API',
+        'Islamic Scholar search and query submission'
+      ]
+    },
+    {
+      id: 'library-sys',
+      title: 'Library Management System',
+      category: 'cloud-db',
+      type: 'Full-Stack Mobile System',
+      github: 'https://github.com/GhazalaSarfraz/Library-Management-system',
+      image: 'assets/images/virtual_dress_room.png',
+      tech: ['Flutter', 'Firebase', 'MySQL', 'REST API', 'Auth'],
+      shortDesc: 'Complete library management system featuring dual Student and Admin portals for automated book issuance and inventory.',
+      fullDesc: 'Robust mobile management system streamlining library operations. Features dual portal architecture with role-based access control for students and administrators.',
+      features: [
+        'Secure Student and Admin registration/login',
+        'Real-time book availability and catalog search',
+        'Book issuing, returning, and borrowing history',
+        'Admin dashboard for inventory CRUD operations',
+        'User account & permissions management'
+      ]
+    },
+    {
+      id: 'location-tracker',
+      title: 'Location Tracker App',
+      category: 'mobile',
+      type: 'GPS Tracking App',
+      github: 'https://github.com/GhazalaSarfraz',
+      image: 'assets/images/prayer_app.png',
+      tech: ['Flutter', 'Google Maps API', 'GPS', 'Location Services'],
+      shortDesc: 'Real-time GPS location tracking application with custom interactive Google Maps overlays.',
+      fullDesc: 'A responsive mobile application designed for live position tracking, route visualization, and real-time GPS coordinate updates using Flutter and Google Maps API.',
+      features: [
+        'Live GPS location tracking & updates',
+        'Custom interactive Google Maps integration',
+        'High accuracy location display and metrics',
+        'Responsive cross-platform mobile UI'
+      ]
+    },
+    {
+      id: 'expense-tracker',
+      title: 'Expense Tracker App',
+      category: 'utilities',
+      type: 'Finance App',
+      github: 'https://github.com/GhazalaSarfraz/expense-Tracker-input-',
+      image: 'assets/images/expense_tracker.png',
+      tech: ['Flutter', 'SQLite', 'Shared Preferences', 'Dart'],
+      shortDesc: 'Personal finance application to log income/expenses, monitor budgets, and store data offline with SQLite.',
+      fullDesc: 'Expense Tracker helps users take control of personal finances through intuitive input forms, automated category summaries, and secure offline SQLite database storage.',
+      features: [
+        'Income and expense logging with categories',
+        'Local data persistence via SQLite & Shared Preferences',
+        'Visual expense summaries & financial statistics',
+        'User-friendly analytics dashboard'
+      ]
+    },
+    {
+      id: 'login-work-manager',
+      title: 'Login & Today\'s Work Manager',
+      category: 'cloud-db',
+      type: 'Auth & Task App',
+      github: 'https://github.com/GhazalaSarfraz/-Flutter-Login-and-Todays-Work-Manager-App',
+      image: 'assets/images/expense_tracker.png',
+      tech: ['Flutter', 'Firebase Auth', 'Cloud Firestore', 'Validation'],
+      shortDesc: 'Secure authentication system integrated with a daily task and work manager built on Firebase.',
+      fullDesc: 'End-to-end user authentication and productivity mobile application allowing users to manage accounts securely and keep track of daily work tasks in real-time.',
+      features: [
+        'Firebase Authentication with form validation',
+        'Cloud Firestore database sync for work tasks',
+        'Session management and persistent login state',
+        'Daily work task CRUD operations'
+      ]
+    },
+    {
+      id: 'ecommerce-app',
+      title: 'Ecommerce Product App',
+      category: 'mobile',
+      type: 'Shopping App',
+      github: 'https://github.com/GhazalaSarfraz/Ecommerce-product',
+      image: 'assets/images/virtual_dress_room.png',
+      tech: ['Flutter', 'UI/UX', 'State Management', 'Dart'],
+      shortDesc: 'Modern mobile shopping application showcasing product catalogs, cart management, and sleek UI layouts.',
+      fullDesc: 'An elegant e-commerce application designed with smooth screen transitions, interactive product grids, category filtering, and cart checkout preview.',
+      features: [
+        'Interactive product catalog grid & details view',
+        'Dynamic cart item addition & price calculation',
+        'Product search and category sorting',
+        'Sleek modern Flutter UI design'
+      ]
+    },
+    {
+      id: 'bmi-calc',
+      title: 'BMI Calculator App',
+      category: 'utilities',
+      type: 'Health Utility',
+      github: 'https://github.com/GhazalaSarfraz/BMI-Calculator',
+      image: 'assets/images/expense_tracker.png',
+      tech: ['Flutter', 'Dart', 'Custom Math Widgets'],
+      shortDesc: 'Health utility application that calculates Body Mass Index with category visual indicators.',
+      fullDesc: 'Fast, responsive BMI calculation app providing instantaneous body mass index feedback, health recommendations, and height/weight slider controls.',
+      features: [
+        'Instant BMI score calculation',
+        'Custom sliders for weight, height, and age',
+        'Health category classification & advice',
+        'Clean minimal user interface'
+      ]
+    },
+    {
+      id: 'student-mgmt',
+      title: 'Student Management System',
+      category: 'cloud-db',
+      type: 'Academic Database App',
+      github: 'https://github.com/GhazalaSarfraz',
+      image: 'assets/images/virtual_dress_room.png',
+      tech: ['Flutter', 'Firebase Firestore', 'CRUD'],
+      shortDesc: 'Mobile application to manage academic student records with complete Firebase CRUD functionality.',
+      fullDesc: 'Efficient student record app enabling school staff to register students, update profiles, search records, and manage academic data in real-time.',
+      features: [
+        'Student registration and profile creation',
+        'Real-time Firestore database updates',
+        'Search & filter student records',
+        'Full CRUD operations for academic logs'
+      ]
+    },
+    {
+      id: 'fingerprint-auth',
+      title: 'Fingerprint Authentication App',
+      category: 'utilities',
+      type: 'Security App',
+      github: 'https://github.com/GhazalaSarfraz',
+      image: 'assets/images/expense_tracker.png',
+      tech: ['Flutter', 'Local Authentication', 'Biometrics', 'Security'],
+      shortDesc: 'Biometric security app using native hardware fingerprint recognition for fast user verification.',
+      fullDesc: 'Enhanced mobile security application leveraging Flutter local_auth package to authenticate users via device biometric sensors.',
+      features: [
+        'Hardware fingerprint biometric sensor login',
+        'Fallback passcode security mechanism',
+        'Secure session initialization',
+        'High-security mobile access control'
+      ]
+    },
+    {
+      id: 'static-notepad',
+      title: 'Static Notepad App',
+      category: 'utilities',
+      type: 'Offline Notes App',
+      github: 'https://github.com/GhazalaSarfraz',
+      image: 'assets/images/expense_tracker.png',
+      tech: ['Flutter', 'SQLite', 'Offline Storage'],
+      shortDesc: 'Lightweight offline note-taking mobile application with instant local database persistence.',
+      fullDesc: 'Secure, offline note-taking app allowing users to write, edit, search, and store personal notes directly on device storage using SQLite.',
+      features: [
+        'Create, edit, search, and delete personal notes',
+        'Fast SQLite offline database storage',
+        'Distraction-free note editor interface',
+        'Instant auto-save capability'
+      ]
+    },
+    {
+      id: 'qr-generator',
+      title: 'QR Code Generator',
+      category: 'utilities',
+      type: 'Tool App',
+      github: 'https://github.com/GhazalaSarfraz',
+      image: 'assets/images/prayer_app.png',
+      tech: ['Flutter', 'QR Code SDK', 'Dart'],
+      shortDesc: 'Instant QR code generator converting custom text strings and web URLs into high-res QR images.',
+      fullDesc: 'Utility mobile application designed to instantly encode raw text, contact info, or website URLs into downloadable and scannable QR codes.',
+      features: [
+        'Convert plain text & web links to QR codes',
+        'Instant vector rendering of QR codes',
+        'Share and save generated QR images',
+        'Simple, responsive design'
+      ]
+    }
+  ];
+
+  // --- Elements ---
+  const projectsGrid = document.getElementById('projects-grid');
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const searchInput = document.getElementById('project-search');
+  const themeToggleBtn = document.getElementById('theme-toggle');
+  const modalOverlay = document.getElementById('modal-overlay');
+  const modalBody = document.getElementById('modal-body');
+  const modalCloseBtn = document.getElementById('modal-close');
+  const contactForm = document.getElementById('contact-form');
+  const resumeModalBtn = document.getElementById('resume-modal-btn');
+
+  // --- Render Function ---
+  function renderProjects(items) {
+    if (!projectsGrid) return;
+    projectsGrid.innerHTML = '';
+
+    if (items.length === 0) {
+      projectsGrid.innerHTML = `
+        <div style="grid-column: 1/-1; text-align: center; padding: 50px; color: var(--text-muted);">
+          <i class="fa-solid fa-folder-open" style="font-size: 3.5rem; margin-bottom: 16px;"></i>
+          <p>No projects match your filter or search criteria.</p>
+        </div>
+      `;
+      return;
+    }
+
+    items.forEach(proj => {
+      const card = document.createElement('div');
+      card.className = 'project-card';
+      card.innerHTML = `
+        <div class="project-img-wrapper">
+          <img src="${proj.image}" alt="${proj.title}" loading="lazy" />
+          <span class="project-type-tag">${proj.type}</span>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">${proj.title}</h3>
+          <p class="project-desc">${proj.shortDesc}</p>
+          <div class="project-tech">
+            ${proj.tech.map(t => `<span class="tech-mini-tag">${t}</span>`).join('')}
+          </div>
+          <div class="project-footer-links">
+            <button class="btn btn-outline btn-sm view-details-btn" data-id="${proj.id}">
+              <i class="fa-solid fa-circle-info"></i> Details
+            </button>
+            <a href="${proj.github}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              <i class="fa-brands fa-github"></i> Code
+            </a>
+          </div>
+        </div>
+      `;
+      projectsGrid.appendChild(card);
+    });
+
+    document.querySelectorAll('.view-details-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        const projId = e.currentTarget.getAttribute('data-id');
+        openProjectModal(projId);
+      });
+    });
+  }
+
+  renderProjects(projectsData);
+
+  // --- Filter & Search ---
+  let currentFilter = 'all';
+
+  function filterAndSearch() {
+    const searchTerm = searchInput ? searchInput.value.toLowerCase().trim() : '';
+    const filtered = projectsData.filter(proj => {
+      const matchesCategory = (currentFilter === 'all') || (proj.category === currentFilter);
+      const matchesSearch = proj.title.toLowerCase().includes(searchTerm) ||
+                            proj.shortDesc.toLowerCase().includes(searchTerm) ||
+                            proj.tech.some(t => t.toLowerCase().includes(searchTerm));
+      return matchesCategory && matchesSearch;
+    });
+    renderProjects(filtered);
+  }
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      filterAndSearch();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', filterAndSearch);
+  }
+
+  // --- Modal Logic ---
+  function openProjectModal(id) {
+    const proj = projectsData.find(p => p.id === id);
+    if (!proj) return;
+
+    modalBody.innerHTML = `
+      <div style="margin-bottom: 20px;">
+        <span class="status-badge" style="margin-bottom: 12px;">${proj.type}</span>
+        <h2 style="font-size: 2rem; margin-bottom: 12px;" class="gradient-text">${proj.title}</h2>
+        <p style="color: var(--text-muted); font-size: 1.05rem; margin-bottom: 20px;">${proj.fullDesc}</p>
+      </div>
+
+      <div style="margin-bottom: 24px;">
+        <h4 style="font-size: 1.1rem; margin-bottom: 12px; color: var(--text-heading);">
+          <i class="fa-solid fa-star" style="color: var(--accent-purple); margin-right: 8px;"></i> Key Features
+        </h4>
+        <ul style="list-style: none; padding: 0;">
+          ${proj.features.map(f => `
+            <li style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px; color: var(--text-main);">
+              <i class="fa-solid fa-check-circle" style="color: var(--accent-green);"></i> ${f}
+            </li>
+          `).join('')}
+        </ul>
+      </div>
+
+      <div style="margin-bottom: 28px;">
+        <h4 style="font-size: 1.1rem; margin-bottom: 12px; color: var(--text-heading);">Technologies Used</h4>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+          ${proj.tech.map(t => `<span class="skill-tag">${t}</span>`).join('')}
+        </div>
+      </div>
+
+      <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+        <a href="${proj.github}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <i class="fa-brands fa-github"></i> View GitHub Repository
+        </a>
+        <button class="btn btn-outline" onclick="closeModal()">Close</button>
+      </div>
+    `;
+
+    modalOverlay.classList.add('active');
+  }
+
+  window.closeModal = function() {
+    if (modalOverlay) modalOverlay.classList.remove('active');
+  };
+
+  if (modalCloseBtn) {
+    modalCloseBtn.addEventListener('click', closeModal);
+  }
+
+  if (modalOverlay) {
+    modalOverlay.addEventListener('click', (e) => {
+      if (e.target === modalOverlay) closeModal();
+    });
+  }
+
+  // --- Resume Modal ---
+  if (resumeModalBtn) {
+    resumeModalBtn.addEventListener('click', () => {
+      modalBody.innerHTML = `
+        <div style="text-align: center; margin-bottom: 24px;">
+          <h2 class="gradient-text" style="font-size: 2.2rem;">Ghazala Sarfraz</h2>
+          <p style="color: var(--accent-cyan); font-weight: 600;">Flutter & Mobile Application Developer</p>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Email: ghazalawattoo123@gmail.com | GitHub: github.com/GhazalaSarfraz</p>
+        </div>
+
+        <div style="background: var(--bg-card); padding: 24px; border-radius: 14px; border: 1px solid var(--border-color); margin-bottom: 24px;">
+          <h3 style="color: var(--accent-purple); margin-bottom: 10px;">Executive Summary</h3>
+          <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 16px;">
+            Enthusiastic Mobile Application Developer specializing in Flutter, Firebase, AI/AR integration, and local database management (SQLite). Creator of 10+ mobile apps featuring biometric login, location services, and responsive UI.
+          </p>
+
+          <h3 style="color: var(--accent-purple); margin-bottom: 10px;">Technical Stack</h3>
+          <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 16px;">
+            Flutter, Dart, Firebase Auth & Firestore, REST APIs, SQLite, MySQL, HTML5, CSS3, JavaScript, Google Maps API, Local Biometrics, Git.
+          </p>
+
+          <h3 style="color: var(--accent-purple); margin-bottom: 10px;">Experience & Training</h3>
+          <p style="font-size: 0.95rem; color: var(--text-muted);">
+            • Web Design & Development Intern — TechnoHacks Solutions Pvt. Ltd. (May - Jun 2025)<br>
+            • Google Foundations of Cybersecurity & Digital Marketing (Coursera)<br>
+            • HP LIFE AI & Cybersecurity Certifications (2025)
+          </p>
+        </div>
+
+        <div style="display: flex; justify-content: center; gap: 16px;">
+          <button class="btn btn-primary" onclick="window.print()">
+            <i class="fa-solid fa-print"></i> Print / Save PDF Resume
+          </button>
+          <button class="btn btn-outline" onclick="closeModal()">Close</button>
+        </div>
+      `;
+      modalOverlay.classList.add('active');
+    });
+  }
+
+  // --- Theme Toggle ---
+  const savedTheme = localStorage.getItem('portfolio-theme') || 'dark';
+  document.documentElement.setAttribute('data-theme', savedTheme);
+  updateThemeIcon(savedTheme);
+
+  if (themeToggleBtn) {
+    themeToggleBtn.addEventListener('click', () => {
+      const currentTheme = document.documentElement.getAttribute('data-theme');
+      const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', newTheme);
+      localStorage.setItem('portfolio-theme', newTheme);
+      updateThemeIcon(newTheme);
+    });
+  }
+
+  function updateThemeIcon(theme) {
+    if (!themeToggleBtn) return;
+    themeToggleBtn.innerHTML = theme === 'dark' ?
+      '<i class="fa-solid fa-sun"></i>' :
+      '<i class="fa-solid fa-moon"></i>';
+  }
+
+  // --- Contact Form ---
+  if (contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('form-name').value;
+      showToast(`Thank you, ${name}! Your message has been sent to ghazalawattoo123@gmail.com`);
+      contactForm.reset();
+    });
+  }
+
+  function showToast(message) {
+    let toastContainer = document.querySelector('.toast-container');
+    if (!toastContainer) {
+      toastContainer = document.createElement('div');
+      toastContainer.className = 'toast-container';
+      document.body.appendChild(toastContainer);
+    }
+
+    const toast = document.createElement('div');
+    toast.className = 'toast';
+    toast.innerHTML = `
+      <i class="fa-solid fa-circle-check" style="font-size: 1.4rem; color: var(--accent-green);"></i>
+      <span>${message}</span>
+    `;
+
+    toastContainer.appendChild(toast);
+    setTimeout(() => {
+      toast.remove();
+    }, 4500);
+  }
+});

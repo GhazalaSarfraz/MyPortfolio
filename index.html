@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ghazala Sarfraz | Flutter & Mobile Application Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Ghazala Sarfraz - Mobile Application Developer specializing in Flutter, Firebase, AI/AR integration, and modern Web Design.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Devicons & FontAwesome -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Preloader Screen -->
+  <div id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo">Ghazala Sarfraz</div>
+      <div class="preloader-bar">
+        <div class="preloader-progress"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Canvas Particle Background -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Ambient Glow Effects -->
+  <div class="bg-glow-1"></div>
+  <div class="bg-glow-2"></div>
+
+  <!-- Floating Glass Navbar -->
+  <header class="navbar">
+    <div class="container-nav">
+      <a href="#hero" class="nav-brand">
+        <i class="fa-solid fa-code" style="color: var(--accent-purple);"></i> Ghazala <span>Sarfraz</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#tech-stack" class="nav-link">Tech Stack</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+          <i class="fa-solid fa-sun"></i>
+        </button>
+        <button id="resume-modal-btn" class="btn btn-outline btn-sm">
+          <i class="fa-solid fa-file-pdf"></i> CV
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm">Hire Me</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-text-content">
+          <div class="status-badge">
+            <span class="status-dot"></span> Open for Freelance & Mobile Roles
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Ghazala Sarfraz</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            <i class="fa-mobile-screen-button" style="color: var(--accent-purple); margin-right: 8px;"></i> Flutter & Mobile Application Developer
+          </h2>
+          <p class="hero-description">
+            Building next-generation mobile applications powered by Flutter, Firebase, and AI/AR technology. Creator of 10+ Android/iOS cross-platform solutions.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-rocket"></i> View Projects
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fa-solid fa-paper-plane"></i> Contact Me
+            </a>
+          </div>
+
+          <div class="social-links">
+            <a href="https://github.com/GhazalaSarfraz/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/ghazala-sarfraz" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:ghazalawattoo123@gmail.com" class="social-icon" aria-label="Email Contact">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-avatar-container">
+          <div class="avatar-wrapper">
+            <img src="assets/images/hero_avatar.png" alt="Ghazala Sarfraz Mobile Developer" class="avatar-img" />
+            <div class="tech-badge-floating tb-1">
+              <i class="devicon-flutter-plain colored"></i> Flutter Specialist
+            </div>
+            <div class="tech-badge-floating tb-2">
+              <i class="devicon-firebase-plain colored"></i> Firebase Cloud
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="about-card">
+        <div class="about-grid">
+          <div class="about-text">
+            <h2 class="section-title" style="text-align: left;">About <span class="gradient-text">Me</span></h2>
+            <p>
+              I am a dedicated Mobile Application Developer specializing in Flutter and cross-platform architecture. With a strong software engineering foundation, I create secure, high-performance, and visually captivating mobile applications.
+            </p>
+            <p>
+              My expertise includes AI & Augmented Reality try-on systems, GPS location services using Google Maps API, local database offline caching (SQLite), and Firebase cloud backends.
+            </p>
+            <p>
+              Having engineered 10+ Android/iOS projects alongside completing a Web Design & Development internship at TechnoHacks Solutions, I focus on clean code, seamless user interfaces, and fast performance.
+            </p>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-item">
+              <div class="stat-number">12+</div>
+              <div class="stat-label">Projects Built</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">5+</div>
+              <div class="stat-label">Certifications</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Client Satisfaction</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <div class="container">
+      <h2 class="section-title">What I <span class="gradient-text">Offer</span></h2>
+      <p class="section-subtitle">Specialized technical services designed for modern mobile and web ecosystems</p>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+          <h3 class="service-title">Cross-Platform Mobile Apps</h3>
+          <p class="service-desc">Single-codebase Flutter application development for iOS & Android with custom UI widgets and smooth animations.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3 class="service-title">AI & AR Integration</h3>
+          <p class="service-desc">Integration of Augmented Reality virtual fitting rooms, computer vision tools, and smart recommendation engines.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-cloud"></i></div>
+          <h3 class="service-title">Cloud & Backend APIs</h3>
+          <p class="service-desc">Firebase Authentication, Cloud Firestore database sync, REST API consumption, and MySQL/SQLite integration.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+          <h3 class="service-title">Responsive Web Design</h3>
+          <p class="service-desc">Modern glassmorphic web pages built with clean HTML5, CSS3, JavaScript, and responsive design systems.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack Grid -->
+  <section id="tech-stack" class="tech-stack-section">
+    <div class="container">
+      <h2 class="section-title">Tech <span class="gradient-text">Stack</span></h2>
+      <p class="section-subtitle">Frameworks, languages, and developer tools in my tech stack</p>
+
+      <div class="tech-icons-grid">
+        <div class="tech-icon-box">
+          <i class="devicon-flutter-plain colored"></i>
+          <span>Flutter</span>
+        </div>
+
+        <div class="tech-icon-box">
+          <i class="devicon-dart-plain colored"></i>
+          <span>Dart</span>
+        </div>
+
+        <div class="tech-icon-box">
+          <i class="devicon-firebase-plain colored"></i>
+          <span>Firebase</span>
+        </div>
+
+        <div class="tech-icon-box">
+          <i class="devicon-android-plain colored"></i>
+          <span>Android</span>
+        </div>
+
+        <div class="tech-icon-box">
+          <i class="devicon-sqlite-plain colored"></i>
+          <span>SQLite</span>
+        </div>
+
+        <div class="tech-icon-box">
+          <i class="devicon-mysql-plain colored"></i>
+          <span>MySQL</span>
+        </div>
+
+        <div class="tech-icon-box">
+          <i class="devicon-javascript-plain colored"></i>
+          <span>JavaScript</span>
+        </div>
+
+        <div class="tech-icon-box">
+          <i class="devicon-html5-plain colored"></i>
+          <span>HTML5</span>
+        </div>
+
+        <div class="tech-icon-box">
+          <i class="devicon-css3-plain colored"></i>
+          <span>CSS3</span>
+        </div>
+
+        <div class="tech-icon-box">
+          <i class="devicon-git-plain colored"></i>
+          <span>Git</span>
+        </div>
+
+        <div class="tech-icon-box">
+          <i class="devicon-github-original colored"></i>
+          <span>GitHub</span>
+        </div>
+
+        <div class="tech-icon-box">
+          <i class="devicon-python-plain colored"></i>
+          <span>Python</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      <p class="section-subtitle">Explore my 12 complete mobile & web app projects with source code</p>
+
+      <div class="project-controls">
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All Projects (12)</button>
+          <button class="filter-btn" data-filter="ai-ar">AI & AR</button>
+          <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+          <button class="filter-btn" data-filter="cloud-db">Cloud & DB</button>
+          <button class="filter-btn" data-filter="utilities">Utilities</button>
+        </div>
+
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="project-search" placeholder="Search by project name or technology..." />
+        </div>
+      </div>
+
+      <div id="projects-grid" class="projects-grid">
+        <!-- Rendered by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Certifications -->
+  <section id="experience" class="timeline-section">
+    <div class="container">
+      <div class="dual-grid">
+        <!-- Experience -->
+        <div>
+          <h3 class="timeline-title">
+            <i class="fa-solid fa-briefcase"></i> Work Experience
+          </h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <div class="timeline-role">Web Design & Development Intern (Remote)</div>
+                <div class="timeline-company">TechnoHacks Solutions Pvt. Ltd.</div>
+                <span class="timeline-date">08 May – 07 Jun 2025</span>
+                <p class="timeline-desc">
+                  Worked remotely on real-world web design and development tasks as part of a structured internship program. Applied HTML, CSS, and JavaScript to refine functional web interfaces.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <div class="timeline-role">Flutter Mobile Developer</div>
+                <div class="timeline-company">Academic & Independent Development</div>
+                <span class="timeline-date">2024 – Present</span>
+                <p class="timeline-desc">
+                  Developed 10+ cross-platform Flutter applications including Final Year AI/AR Virtual Fitting Room, Prayer App with Qibla compass, Library Management, and Biometric Security apps.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div>
+          <h3 class="timeline-title">
+            <i class="fa-solid fa-award"></i> Training & Certifications
+          </h3>
+          <div class="certs-grid">
+            <div class="cert-card">
+              <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
+              <div class="cert-info">
+                <h4>Foundations of Cybersecurity</h4>
+                <p>Issued by: Google via Coursera</p>
+              </div>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
+              <div class="cert-info">
+                <h4>Foundations of Digital Marketing & E-commerce</h4>
+                <p>Issued by: Google via Coursera</p>
+              </div>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-icon"><i class="fa-solid fa-brain"></i></div>
+              <div class="cert-info">
+                <h4>AI for Beginners</h4>
+                <p>Issued by: HP LIFE (Apr 2025)</p>
+              </div>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <div class="cert-info">
+                <h4>Cybersecurity Awareness</h4>
+                <p>Issued by: HP LIFE (May 2025)</p>
+              </div>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-icon"><i class="fa-solid fa-file-powerpoint"></i></div>
+              <div class="cert-info">
+                <h4>MS Office Course (Word, Excel, PowerPoint)</h4>
+                <p>Productivity Suite Certification</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+      <p class="section-subtitle">Let's discuss mobile app development, freelance projects, or job opportunities</p>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <h3 style="font-size: 1.5rem; margin-bottom: 24px;">Contact Details</h3>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div class="contact-item-text">
+              <label>Email</label>
+              <a href="mailto:ghazalawattoo123@gmail.com">ghazalawattoo123@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <i class="fa-brands fa-github"></i>
+            </div>
+            <div class="contact-item-text">
+              <label>GitHub</label>
+              <a href="https://github.com/GhazalaSarfraz/" target="_blank" rel="noopener noreferrer">github.com/GhazalaSarfraz</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <i class="fa-brands fa-linkedin"></i>
+            </div>
+            <div class="contact-item-text">
+              <label>LinkedIn</label>
+              <a href="https://www.linkedin.com/in/ghazala-sarfraz" target="_blank" rel="noopener noreferrer">linkedin.com/in/ghazala-sarfraz</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div class="contact-item-text">
+              <label>Location</label>
+              <p>Remote & Onsite Available</p>
+            </div>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form">
+          <div class="form-group">
+            <label for="form-name">Your Name</label>
+            <input type="text" id="form-name" class="form-control" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="form-email">Your Email</label>
+            <input type="email" id="form-email" class="form-control" placeholder="name@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="form-subject">Subject</label>
+            <input type="text" id="form-subject" class="form-control" placeholder="Project Inquiry / Hiring" required />
+          </div>
+
+          <div class="form-group">
+            <label for="form-message">Message</label>
+            <textarea id="form-message" class="form-control" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-container">
+      <div class="footer-text">
+        © 2026 <strong>Ghazala Sarfraz</strong>. All rights reserved. Built with modern web tech & Flutter passion.
+      </div>
+
+      <div class="social-links">
+        <a href="https://github.com/GhazalaSarfraz/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/ghazala-sarfraz" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Component -->
+  <div id="modal-overlay" class="modal-overlay">
+    <div class="modal-container">
+      <button id="modal-close" class="modal-close-btn" aria-label="Close Modal">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
