@@ -69,7 +69,7 @@
   </header>
 
   <!-- Hero Section -->
-  <section id="hero" class="hero">
+  <section id="hero" class="hero reveal-on-scroll">
     <div class="container">
       <div class="hero-grid">
         <div class="hero-text-content">
@@ -125,7 +125,7 @@
   </section>
 
   <!-- About Me Section -->
-  <section id="about" class="about">
+  <section id="about" class="about reveal-on-scroll">
     <div class="container">
       <div class="about-card">
         <div class="about-grid">
@@ -183,7 +183,7 @@
   </section>
 
   <!-- DYNAMIC INFINITE MARQUEE SLIDER FOR SKILLS -->
-  <section id="skills" class="marquee-section">
+  <section id="skills" class="marquee-section reveal-on-scroll">
     <div class="container">
       <h2 class="section-title">Technical & Professional <span class="gradient-text">Skills</span></h2>
       <p class="section-subtitle">Core engineering competencies, frameworks, cloud platforms, and database systems</p>
@@ -239,7 +239,7 @@
   </section>
 
   <!-- Projects Section -->
-  <section id="projects" class="projects">
+  <section id="projects" class="projects reveal-on-scroll">
     <div class="container">
       <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
       <p class="section-subtitle">Explore my 12 complete mobile & web application projects with working UI previews</p>
@@ -266,7 +266,7 @@
   </section>
 
   <!-- Work Experience Section -->
-  <section id="experience" class="experience-section">
+  <section id="experience" class="experience-section reveal-on-scroll">
     <div class="container">
       <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
       <p class="section-subtitle">Professional internship experience and software engineering background</p>
@@ -299,8 +299,8 @@
     </div>
   </section>
 
-  <!-- Education Section -->
-  <section id="education" class="education-section">
+  <!-- Education Section with Course Pill Hover Animations -->
+  <section id="education" class="education-section reveal-on-scroll">
     <div class="container">
       <h2 class="section-title">Academic <span class="gradient-text">Education</span></h2>
       <p class="section-subtitle">Degree credentials, CGPA performance, and core computer science coursework</p>
@@ -318,78 +318,103 @@
         </div>
 
         <div style="margin-top: 20px;">
-          <h4 style="font-size: 1.1rem; color: var(--text-heading); margin-bottom: 12px;">
-            <i class="fa-solid fa-book-bookmark" style="color: var(--accent-purple); margin-right: 8px;"></i> Relevant Coursework
+          <h4 style="font-size: 1.1rem; color: var(--text-heading); margin-bottom: 14px;">
+            <i class="fa-solid fa-book-bookmark" style="color: var(--accent-purple); margin-right: 8px;"></i> Relevant Coursework (Hover to Interact)
           </h4>
           <div class="coursework-grid">
-            <span class="course-pill"><i class="fa-solid fa-brain" style="color: var(--accent-purple); margin-right: 6px;"></i> Artificial Intelligence</span>
-            <span class="course-pill"><i class="fa-solid fa-robot" style="color: var(--accent-cyan); margin-right: 6px;"></i> Machine Learning</span>
-            <span class="course-pill"><i class="fa-solid fa-sitemap" style="color: #ec4899; margin-right: 6px;"></i> Data Structures & Algorithms</span>
-            <span class="course-pill"><i class="fa-solid fa-cubes" style="color: #f59e0b; margin-right: 6px;"></i> Object Oriented Programming (OOP)</span>
-            <span class="course-pill"><i class="fa-solid fa-database" style="color: var(--accent-green); margin-right: 6px;"></i> Database Systems</span>
-            <span class="course-pill"><i class="fa-solid fa-code" style="color: var(--accent-amber); margin-right: 6px;"></i> Web Development</span>
-            <span class="course-pill"><i class="fa-solid fa-mobile-screen" style="color: var(--accent-pink); margin-right: 6px;"></i> Mobile App Development</span>
-            <span class="course-pill"><i class="fa-solid fa-diagram-project" style="color: var(--accent-indigo); margin-right: 6px;"></i> Software Engineering</span>
-            <span class="course-pill"><i class="fa-solid fa-shield-halved" style="color: #10b981; margin-right: 6px;"></i> Cybersecurity</span>
-            <span class="course-pill"><i class="fa-solid fa-lock" style="color: #06b6d4; margin-right: 6px;"></i> Information Security</span>
+            <span class="course-pill"><i class="fa-solid fa-brain" style="color: var(--accent-purple);"></i> Artificial Intelligence</span>
+            <span class="course-pill"><i class="fa-solid fa-robot" style="color: var(--accent-cyan);"></i> Machine Learning</span>
+            <span class="course-pill"><i class="fa-solid fa-sitemap" style="color: #ec4899;"></i> Data Structures & Algorithms</span>
+            <span class="course-pill"><i class="fa-solid fa-cubes" style="color: #f59e0b;"></i> Object Oriented Programming (OOP)</span>
+            <span class="course-pill"><i class="fa-solid fa-database" style="color: var(--accent-green);"></i> Database Systems</span>
+            <span class="course-pill"><i class="fa-solid fa-code" style="color: var(--accent-amber);"></i> Web Development</span>
+            <span class="course-pill"><i class="fa-solid fa-mobile-screen" style="color: var(--accent-pink);"></i> Mobile App Development</span>
+            <span class="course-pill"><i class="fa-solid fa-diagram-project" style="color: var(--accent-indigo);"></i> Software Engineering</span>
+            <span class="course-pill"><i class="fa-solid fa-shield-halved" style="color: #10b981;"></i> Cybersecurity</span>
+            <span class="course-pill"><i class="fa-solid fa-lock" style="color: #06b6d4;"></i> Information Security</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Certificates Section -->
-  <section id="certificates" class="certificates-section">
+  <!-- Certificates Section with Stagger Entry & View Certificate Buttons -->
+  <section id="certificates" class="certificates-section reveal-on-scroll">
     <div class="container">
       <h2 class="section-title">Certifications & <span class="gradient-text">Training</span></h2>
       <p class="section-subtitle">Verified professional courses and technical skill certifications</p>
 
-      <div class="certs-grid">
-        <div class="cert-card">
-          <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
-          <div class="cert-info">
-            <h4 style="font-size: 1.05rem; color: var(--text-heading);">Foundations of Cybersecurity</h4>
-            <p style="font-size: 0.85rem; color: var(--text-muted);">Issued by: Google via Coursera</p>
+      <div class="certs-grid stagger-container">
+        <div class="cert-card stagger-item">
+          <div class="cert-main-info">
+            <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
+            <div class="cert-info">
+              <h4 style="font-size: 1.05rem; color: var(--text-heading);">Foundations of Cybersecurity</h4>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Issued by: Google via Coursera</p>
+            </div>
           </div>
+          <button class="btn-view-cert cert-modal-btn" data-cert="Google Foundations of Cybersecurity" data-issuer="Google via Coursera" data-date="2025">
+            <i class="fa-solid fa-certificate"></i> View Certificate Details
+          </button>
         </div>
 
-        <div class="cert-card">
-          <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
-          <div class="cert-info">
-            <h4 style="font-size: 1.05rem; color: var(--text-heading);">Digital Marketing & E-commerce</h4>
-            <p style="font-size: 0.85rem; color: var(--text-muted);">Issued by: Google via Coursera</p>
+        <div class="cert-card stagger-item">
+          <div class="cert-main-info">
+            <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
+            <div class="cert-info">
+              <h4 style="font-size: 1.05rem; color: var(--text-heading);">Digital Marketing & E-commerce</h4>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Issued by: Google via Coursera</p>
+            </div>
           </div>
+          <button class="btn-view-cert cert-modal-btn" data-cert="Foundations of Digital Marketing & E-commerce" data-issuer="Google via Coursera" data-date="2025">
+            <i class="fa-solid fa-certificate"></i> View Certificate Details
+          </button>
         </div>
 
-        <div class="cert-card">
-          <div class="cert-icon"><i class="fa-solid fa-brain"></i></div>
-          <div class="cert-info">
-            <h4 style="font-size: 1.05rem; color: var(--text-heading);">AI for Beginners</h4>
-            <p style="font-size: 0.85rem; color: var(--text-muted);">Issued by: HP LIFE (Apr 2025)</p>
+        <div class="cert-card stagger-item">
+          <div class="cert-main-info">
+            <div class="cert-icon"><i class="fa-solid fa-brain"></i></div>
+            <div class="cert-info">
+              <h4 style="font-size: 1.05rem; color: var(--text-heading);">AI for Beginners</h4>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Issued by: HP LIFE (Apr 2025)</p>
+            </div>
           </div>
+          <button class="btn-view-cert cert-modal-btn" data-cert="AI for Beginners" data-issuer="HP LIFE" data-date="Apr 2025">
+            <i class="fa-solid fa-certificate"></i> View Certificate Details
+          </button>
         </div>
 
-        <div class="cert-card">
-          <div class="cert-icon"><i class="fa-solid fa-shield-halved"></i></div>
-          <div class="cert-info">
-            <h4 style="font-size: 1.05rem; color: var(--text-heading);">Cybersecurity Awareness</h4>
-            <p style="font-size: 0.85rem; color: var(--text-muted);">Issued by: HP LIFE (May 2025)</p>
+        <div class="cert-card stagger-item">
+          <div class="cert-main-info">
+            <div class="cert-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="cert-info">
+              <h4 style="font-size: 1.05rem; color: var(--text-heading);">Cybersecurity Awareness</h4>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Issued by: HP LIFE (May 2025)</p>
+            </div>
           </div>
+          <button class="btn-view-cert cert-modal-btn" data-cert="Cybersecurity Awareness" data-issuer="HP LIFE" data-date="May 2025">
+            <i class="fa-solid fa-certificate"></i> View Certificate Details
+          </button>
         </div>
 
-        <div class="cert-card">
-          <div class="cert-icon"><i class="fa-solid fa-file-powerpoint"></i></div>
-          <div class="cert-info">
-            <h4 style="font-size: 1.05rem; color: var(--text-heading);">MS Office Certification Suite</h4>
-            <p style="font-size: 0.85rem; color: var(--text-muted);">Word, Excel, PowerPoint</p>
+        <div class="cert-card stagger-item">
+          <div class="cert-main-info">
+            <div class="cert-icon"><i class="fa-solid fa-file-powerpoint"></i></div>
+            <div class="cert-info">
+              <h4 style="font-size: 1.05rem; color: var(--text-heading);">MS Office Certification Suite</h4>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Word, Excel, PowerPoint</p>
+            </div>
           </div>
+          <button class="btn-view-cert cert-modal-btn" data-cert="MS Office Suite (Word, Excel, PowerPoint)" data-issuer="Productivity Certification" data-date="2024">
+            <i class="fa-solid fa-certificate"></i> View Certificate Details
+          </button>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Contact Section -->
-  <section id="contact" class="contact">
+  <section id="contact" class="contact reveal-on-scroll">
     <div class="container">
       <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
       <p class="section-subtitle">Let's discuss web applications, Flutter mobile apps, freelance projects, or hiring opportunities</p>

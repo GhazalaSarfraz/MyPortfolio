@@ -9,6 +9,26 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 900);
   }
 
+  // --- IntersectionObserver Scroll Reveal Animations ---
+  const revealElements = document.querySelectorAll('.reveal-on-scroll');
+  const staggerContainers = document.querySelectorAll('.stagger-container');
+
+  const observerOptions = {
+    threshold: 0.15,
+    rootMargin: '0px 0px -50px 0px'
+  };
+
+  const scrollObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('revealed');
+      }
+    });
+  }, observerOptions);
+
+  revealElements.forEach(el => scrollObserver.observe(el));
+  staggerContainers.forEach(el => scrollObserver.observe(el));
+
   // --- Typewriter Animated Subtitles ---
   const typewriterText = document.getElementById('typewriter-target');
   if (typewriterText) {
@@ -137,6 +157,43 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}&su=${encodeURIComponent('Portfolio Inquiry / Project Request')}`;
       window.open(gmailUrl, '_blank', 'noopener,noreferrer');
+    });
+  });
+
+  // --- Certificate Details Modal Handler ---
+  const certModalBtns = document.querySelectorAll('.cert-modal-btn');
+  const modalOverlay = document.getElementById('modal-overlay');
+  const modalBody = document.getElementById('modal-body');
+  const modalCloseBtn = document.getElementById('modal-close');
+
+  certModalBtns.forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      const certTitle = e.currentTarget.getAttribute('data-cert');
+      const issuer = e.currentTarget.getAttribute('data-issuer');
+      const date = e.currentTarget.getAttribute('data-date');
+
+      modalBody.innerHTML = `
+        <div style="text-align: center; padding: 20px 10px;">
+          <div style="width: 80px; height: 80px; border-radius: 50%; background: rgba(16, 185, 129, 0.15); color: var(--accent-green); display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin: 0 auto 20px;">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <h2 style="font-size: 1.8rem; margin-bottom: 10px;" class="gradient-text">${certTitle}</h2>
+          <div style="font-size: 1.05rem; color: var(--accent-cyan); font-weight: 700; margin-bottom: 6px;">Issued by: ${issuer}</div>
+          <div style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 24px;">Verified Date / Credentials: ${date}</div>
+
+          <div style="background: var(--bg-glass); border: 1px solid var(--border-color); border-radius: 16px; padding: 20px; text-align: left; margin-bottom: 24px;">
+            <h4 style="font-size: 1rem; color: var(--text-heading); margin-bottom: 8px;">
+              <i class="fa-solid fa-circle-check" style="color: var(--accent-green);"></i> Verification Summary
+            </h4>
+            <p style="font-size: 0.9rem; color: var(--text-main);">
+              This professional training credential verifies Ghazala Sarfraz's competency in ${certTitle}. Completed with distinction under ${issuer} curriculum guidelines.
+            </p>
+          </div>
+
+          <button class="btn btn-primary" onclick="closeModal()">Back to Portfolio</button>
+        </div>
+      `;
+      modalOverlay.classList.add('active');
     });
   });
 
@@ -494,9 +551,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const projectsGrid = document.getElementById('projects-grid');
   const filterBtns = document.querySelectorAll('.filter-btn');
   const searchInput = document.getElementById('project-search');
-  const modalOverlay = document.getElementById('modal-overlay');
-  const modalBody = document.getElementById('modal-body');
-  const modalCloseBtn = document.getElementById('modal-close');
   const themeToggleBtn = document.getElementById('theme-toggle');
   const contactForm = document.getElementById('contact-form');
   const resumeModalBtn = document.getElementById('resume-modal-btn');
