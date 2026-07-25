@@ -674,6 +674,21 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
           </div>
 
+          <!-- Academic Education Section -->
+          <div style="margin-bottom: 22px;">
+            <h3 class="cv-section-title" style="font-size: 1.2rem; color: var(--accent-purple); border-bottom: 1px solid var(--border-color); padding-bottom: 6px; margin-bottom: 10px;">
+              <i class="fa-solid fa-graduation-cap"></i> Academic Education
+            </h3>
+            <div style="display: flex; justify-content: space-between; flex-wrap: wrap;">
+              <strong style="font-size: 1rem;">Bachelor of Science in Information Technology (BSIT)</strong>
+              <span style="font-size: 0.9rem; color: var(--accent-cyan); font-weight: 700;">CGPA: 3.63 / 4.00</span>
+            </div>
+            <div style="font-size: 0.9rem; color: var(--text-muted);">Baba Guru Nanak University, Nankana Sahib (2022 – 2026)</div>
+            <div style="font-size: 0.86rem; color: var(--text-main); margin-top: 4px;">
+              <em>Relevant Coursework:</em> Artificial Intelligence, Machine Learning, Database Systems, Web Development, Mobile App Development, Software Engineering.
+            </div>
+          </div>
+
           <!-- Professional Executive Summary -->
           <div style="margin-bottom: 22px;">
             <h3 class="cv-section-title" style="font-size: 1.2rem; color: var(--accent-purple); border-bottom: 1px solid var(--border-color); padding-bottom: 6px; margin-bottom: 10px;">

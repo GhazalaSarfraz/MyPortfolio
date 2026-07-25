@@ -46,12 +46,13 @@
       </a>
 
       <ul class="nav-links">
+        <li><a href="#hero" class="nav-link">Home</a></li>
         <li><a href="#about" class="nav-link">About</a></li>
         <li><a href="#skills" class="nav-link">Skills</a></li>
-        <li><a href="#tech-stack" class="nav-link">Tech Stack</a></li>
-        <li><a href="#services" class="nav-link">Services</a></li>
         <li><a href="#projects" class="nav-link">Projects</a></li>
         <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certificates" class="nav-link">Certificates</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
 
@@ -123,22 +124,43 @@
     </div>
   </section>
 
-  <!-- About Me Section -->
+  <!-- About Me Section (Scannable Bullet Structure) -->
   <section id="about" class="about">
     <div class="container">
       <div class="about-card">
         <div class="about-grid">
           <div class="about-text">
             <h2 class="section-title" style="text-align: left;">About <span class="gradient-text">Me</span></h2>
-            <p>
-              I am a Full-Stack Web & Mobile Engineer specializing in cross-platform Flutter mobile applications, Laravel PHP web platforms, REST APIs, and modern database management systems.
-            </p>
-            <p>
-              My expertise covers end-to-end software development — from front-end responsive UI design and mobile camera/AR integration to secure REST API gateways, Admin Dashboards, MySQL/Oracle database management, and cPanel/Cloud deployment.
-            </p>
-            <p>
-              Architect of Virtual Dress Room (a 3-tier FYP connecting Flutter mobile frontend, Laravel e-commerce web platform, and PyTorch AI GPU inference workers on RunPod).
-            </p>
+            
+            <div class="about-bullets">
+              <div class="about-bullet-item">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <div>
+                  <strong>BSIT Academic Excellence:</strong> Final-year Information Technology student at Baba Guru Nanak University with an outstanding <strong>3.63 / 4.00 CGPA</strong>.
+                </div>
+              </div>
+
+              <div class="about-bullet-item">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <div>
+                  <strong>Mobile & Web Engineering Specialist:</strong> Hands-on developer of cross-platform Flutter mobile applications and scalable Laravel PHP web platforms.
+                </div>
+              </div>
+
+              <div class="about-bullet-item">
+                <i class="fa-solid fa-sitemap"></i>
+                <div>
+                  <strong>AI GPU Architecture Architect:</strong> Creator of <em>Virtual Dress Room</em> (a 3-tier system connecting Flutter mobile UI, Laravel API Gateway, and RunPod RTX 3090 GPU AI inference server).
+                </div>
+              </div>
+
+              <div class="about-bullet-item">
+                <i class="fa-solid fa-database"></i>
+                <div>
+                  <strong>Database & Cloud Operations:</strong> Skilled in MySQL, SQLite, Oracle DB, Firebase Firestore, RESTful APIs, and cPanel cloud hosting deployment.
+                </div>
+              </div>
+            </div>
           </div>
 
           <div class="stats-grid">
@@ -147,12 +169,12 @@
               <div class="stat-label">Projects Completed</div>
             </div>
             <div class="stat-item">
-              <div class="stat-number">5+</div>
-              <div class="stat-label">Certifications</div>
+              <div class="stat-number">3.63</div>
+              <div class="stat-label">BSIT CGPA</div>
             </div>
             <div class="stat-item">
-              <div class="stat-number">100%</div>
-              <div class="stat-label">Client Satisfaction</div>
+              <div class="stat-number">5+</div>
+              <div class="stat-label">Certifications</div>
             </div>
           </div>
         </div>
@@ -160,159 +182,58 @@
     </div>
   </section>
 
-  <!-- DYNAMIC INFINITE MARQUEE SLIDER FOR SKILLS -->
+  <!-- DYNAMIC INFINITE MARQUEE SLIDER FOR SKILLS & TECH STACK (MERGED) -->
   <section id="skills" class="marquee-section">
     <div class="container">
       <h2 class="section-title">Technical & Professional <span class="gradient-text">Skills</span></h2>
-      <p class="section-subtitle">Continuously evolving engineering competencies and problem-solving capabilities</p>
+      <p class="section-subtitle">Core engineering competencies, frameworks, cloud platforms, and database systems</p>
     </div>
 
+    <!-- Track 1 (Skills & Primary Tech) -->
     <div class="marquee-wrapper">
       <div class="marquee-track">
         <div class="skill-pill-badge"><i class="fa-solid fa-code"></i> Full Stack Web Development</div>
         <div class="skill-pill-badge"><i class="fa-solid fa-mobile-screen"></i> Mobile App Development (Cross-platform)</div>
-        <div class="skill-pill-badge"><i class="fa-solid fa-network-wired"></i> REST API Development & Integration</div>
-        <div class="skill-pill-badge"><i class="fa-solid fa-database"></i> Database Design & Management</div>
-        <div class="skill-pill-badge"><i class="fa-solid fa-chart-pie"></i> Admin Panel & Dashboard Development</div>
-        <!-- Duplicated for seamless loop -->
-        <div class="skill-pill-badge"><i class="fa-solid fa-code"></i> Full Stack Web Development</div>
-        <div class="skill-pill-badge"><i class="fa-solid fa-mobile-screen"></i> Mobile App Development (Cross-platform)</div>
-        <div class="skill-pill-badge"><i class="fa-solid fa-network-wired"></i> REST API Development & Integration</div>
-        <div class="skill-pill-badge"><i class="fa-solid fa-database"></i> Database Design & Management</div>
-        <div class="skill-pill-badge"><i class="fa-solid fa-chart-pie"></i> Admin Panel & Dashboard Development</div>
-      </div>
-    </div>
-
-    <div class="marquee-wrapper" style="margin-top: 14px;">
-      <div class="marquee-track marquee-track-reverse">
-        <div class="skill-pill-badge"><i class="fa-solid fa-palette"></i> Responsive UI/UX Design</div>
-        <div class="skill-pill-badge"><i class="fa-solid fa-clipboard-check"></i> Client Requirement Analysis</div>
-        <div class="skill-pill-badge"><i class="fa-solid fa-lightbulb"></i> Analytical Problem Solving</div>
-        <div class="skill-pill-badge"><i class="fa-solid fa-bug-slash"></i> Debugging & Optimization</div>
-        <div class="skill-pill-badge"><i class="fa-solid fa-server"></i> Deployment & Hosting Management</div>
-        <div class="skill-pill-badge"><i class="fa-solid fa-microchip"></i> RunPod GPU AI Inference Pipelines</div>
-        <!-- Duplicated for seamless loop -->
-        <div class="skill-pill-badge"><i class="fa-solid fa-palette"></i> Responsive UI/UX Design</div>
-        <div class="skill-pill-badge"><i class="fa-solid fa-clipboard-check"></i> Client Requirement Analysis</div>
-        <div class="skill-pill-badge"><i class="fa-solid fa-lightbulb"></i> Analytical Problem Solving</div>
-        <div class="skill-pill-badge"><i class="fa-solid fa-bug-slash"></i> Debugging & Optimization</div>
-        <div class="skill-pill-badge"><i class="fa-solid fa-server"></i> Deployment & Hosting Management</div>
-        <div class="skill-pill-badge"><i class="fa-solid fa-microchip"></i> RunPod GPU AI Inference Pipelines</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- DYNAMIC INFINITE MARQUEE SLIDER FOR TECH STACK -->
-  <section id="tech-stack" class="marquee-section">
-    <div class="container">
-      <h2 class="section-title">Tech Stack <span class="gradient-text">I Work With</span></h2>
-      <p class="section-subtitle">Modern frameworks, cloud platforms, AI GPU inference engines, and databases</p>
-    </div>
-
-    <div class="marquee-wrapper">
-      <div class="marquee-track">
         <div class="tech-pill-item"><i class="devicon-flutter-plain colored"></i> Flutter</div>
         <div class="tech-pill-item"><i class="devicon-dart-plain colored"></i> Dart</div>
         <div class="tech-pill-item"><i class="devicon-laravel-original colored"></i> Laravel</div>
         <div class="tech-pill-item"><i class="devicon-php-plain colored"></i> PHP</div>
+        <div class="skill-pill-badge"><i class="fa-solid fa-network-wired"></i> REST API Development & Integration</div>
         <div class="tech-pill-item"><i class="devicon-mysql-plain colored"></i> MySQL</div>
-        <div class="tech-pill-item"><i class="devicon-react-original colored"></i> React.js</div>
-        <div class="tech-pill-item"><i class="devicon-nodejs-plain colored"></i> Node.js</div>
-        <div class="tech-pill-item"><i class="devicon-javascript-plain colored"></i> JavaScript</div>
-        <div class="tech-pill-item"><i class="devicon-css3-plain colored"></i> CSS3</div>
-        <div class="tech-pill-item"><i class="devicon-html5-plain colored"></i> HTML5</div>
         <!-- Duplicated for loop -->
+        <div class="skill-pill-badge"><i class="fa-solid fa-code"></i> Full Stack Web Development</div>
+        <div class="skill-pill-badge"><i class="fa-solid fa-mobile-screen"></i> Mobile App Development (Cross-platform)</div>
         <div class="tech-pill-item"><i class="devicon-flutter-plain colored"></i> Flutter</div>
         <div class="tech-pill-item"><i class="devicon-dart-plain colored"></i> Dart</div>
         <div class="tech-pill-item"><i class="devicon-laravel-original colored"></i> Laravel</div>
         <div class="tech-pill-item"><i class="devicon-php-plain colored"></i> PHP</div>
+        <div class="skill-pill-badge"><i class="fa-solid fa-network-wired"></i> REST API Development & Integration</div>
         <div class="tech-pill-item"><i class="devicon-mysql-plain colored"></i> MySQL</div>
-        <div class="tech-pill-item"><i class="devicon-react-original colored"></i> React.js</div>
-        <div class="tech-pill-item"><i class="devicon-nodejs-plain colored"></i> Node.js</div>
-        <div class="tech-pill-item"><i class="devicon-javascript-plain colored"></i> JavaScript</div>
-        <div class="tech-pill-item"><i class="devicon-css3-plain colored"></i> CSS3</div>
-        <div class="tech-pill-item"><i class="devicon-html5-plain colored"></i> HTML5</div>
       </div>
     </div>
 
+    <!-- Track 2 (Databases, Tools & Cloud) -->
     <div class="marquee-wrapper" style="margin-top: 14px;">
       <div class="marquee-track marquee-track-reverse">
         <div class="tech-pill-item"><i class="devicon-oracle-original colored"></i> Oracle DB</div>
+        <div class="tech-pill-item"><i class="devicon-react-original colored"></i> React.js</div>
+        <div class="tech-pill-item"><i class="devicon-nodejs-plain colored"></i> Node.js</div>
         <div class="tech-pill-item"><i class="devicon-python-plain colored"></i> Python</div>
         <div class="tech-pill-item"><i class="fa-solid fa-bolt" style="color: #8b5cf6;"></i> RunPod GPU</div>
-        <div class="tech-pill-item"><i class="fa-solid fa-microchip" style="color: #76b900;"></i> NVIDIA RTX 3090</div>
-        <div class="tech-pill-item"><i class="devicon-pytorch-original colored"></i> PyTorch AI</div>
+        <div class="skill-pill-badge"><i class="fa-solid fa-chart-pie"></i> Admin Panel & Dashboard Development</div>
         <div class="tech-pill-item"><i class="devicon-postman-plain colored"></i> Postman</div>
         <div class="tech-pill-item"><i class="devicon-github-original colored"></i> GitHub</div>
         <div class="tech-pill-item"><i class="fa-solid fa-server" style="color: #FF6C37;"></i> cPanel Hosting</div>
         <!-- Duplicated for loop -->
         <div class="tech-pill-item"><i class="devicon-oracle-original colored"></i> Oracle DB</div>
+        <div class="tech-pill-item"><i class="devicon-react-original colored"></i> React.js</div>
+        <div class="tech-pill-item"><i class="devicon-nodejs-plain colored"></i> Node.js</div>
         <div class="tech-pill-item"><i class="devicon-python-plain colored"></i> Python</div>
         <div class="tech-pill-item"><i class="fa-solid fa-bolt" style="color: #8b5cf6;"></i> RunPod GPU</div>
-        <div class="tech-pill-item"><i class="fa-solid fa-microchip" style="color: #76b900;"></i> NVIDIA RTX 3090</div>
-        <div class="tech-pill-item"><i class="devicon-pytorch-original colored"></i> PyTorch AI</div>
+        <div class="skill-pill-badge"><i class="fa-solid fa-chart-pie"></i> Admin Panel & Dashboard Development</div>
         <div class="tech-pill-item"><i class="devicon-postman-plain colored"></i> Postman</div>
         <div class="tech-pill-item"><i class="devicon-github-original colored"></i> GitHub</div>
         <div class="tech-pill-item"><i class="fa-solid fa-server" style="color: #FF6C37;"></i> cPanel Hosting</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Services Section -->
-  <section id="services" class="services">
-    <div class="container">
-      <h2 class="section-title">Services <span class="gradient-text">I Offer</span></h2>
-      <p class="section-subtitle">Complete end-to-end development solutions — from idea to deployment</p>
-
-      <div class="services-grid">
-        <div class="service-card">
-          <span class="service-badge">Web</span>
-          <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
-          <h3 class="service-title">Custom Website Development</h3>
-          <p class="service-desc">Tailored business websites, portfolios, and custom web systems with modern responsive design.</p>
-        </div>
-
-        <div class="service-card">
-          <span class="service-badge">Laravel</span>
-          <div class="service-icon"><i class="fa-solid fa-cubes"></i></div>
-          <h3 class="service-title">Full Web Applications</h3>
-          <p class="service-desc">Laravel-based scalable web platforms with authentication, custom workflows, and database architecture.</p>
-        </div>
-
-        <div class="service-card">
-          <span class="service-badge">Mobile</span>
-          <div class="service-icon"><i class="fa-solid fa-mobile-screen"></i></div>
-          <h3 class="service-title">Mobile App Development</h3>
-          <p class="service-desc">Cross-platform iOS & Android mobile applications built with Flutter, Dart, and seamless state management.</p>
-        </div>
-
-        <div class="service-card">
-          <span class="service-badge">Dashboard</span>
-          <div class="service-icon"><i class="fa-solid fa-chart-line"></i></div>
-          <h3 class="service-title">Admin Dashboards & Systems</h3>
-          <p class="service-desc">Feature-rich admin panels, management portals, review moderation, and real-time order tracking.</p>
-        </div>
-
-        <div class="service-card">
-          <span class="service-badge">API</span>
-          <div class="service-icon"><i class="fa-solid fa-network-wired"></i></div>
-          <h3 class="service-title">API Development & Integration</h3>
-          <p class="service-desc">Secure RESTful API gateways, third-party service connectors, and Postman documentation.</p>
-        </div>
-
-        <div class="service-card">
-          <span class="service-badge">Optimization</span>
-          <div class="service-icon"><i class="fa-solid fa-bug"></i></div>
-          <h3 class="service-title">Website Bug Fixing & Speed</h3>
-          <p class="service-desc">Troubleshooting, code optimization, database query tuning, and responsive UI layout bug fixes.</p>
-        </div>
-
-        <div class="service-card">
-          <span class="service-badge">Hosting</span>
-          <div class="service-icon"><i class="fa-solid fa-server"></i></div>
-          <h3 class="service-title">Hosting Setup & Deployment</h3>
-          <p class="service-desc">cPanel deployment, subdomain creation, SSL certificate installation, and domain routing setup.</p>
-        </div>
       </div>
     </div>
   </section>
@@ -344,87 +265,119 @@
     </div>
   </section>
 
-  <!-- Experience & Certifications -->
-  <section id="experience" class="timeline-section">
+  <!-- Work Experience Section -->
+  <section id="experience" class="experience-section">
     <div class="container">
-      <div class="dual-grid">
-        <!-- Experience -->
-        <div>
-          <h3 class="timeline-title">
-            <i class="fa-solid fa-briefcase"></i> Work Experience
-          </h3>
-          <div class="timeline">
-            <div class="timeline-item">
-              <div class="timeline-dot"></div>
-              <div class="timeline-card">
-                <div class="timeline-role">Web Design & Development Intern (Remote)</div>
-                <div class="timeline-company">TechnoHacks Solutions Pvt. Ltd.</div>
-                <span class="timeline-date">08 May – 07 Jun 2025</span>
-                <p class="timeline-desc">
-                  Worked remotely on real-world web design and development tasks as part of a structured internship program. Applied HTML, CSS, and JavaScript to refine functional web interfaces.
-                </p>
-              </div>
-            </div>
+      <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+      <p class="section-subtitle">Professional internship experience and software engineering background</p>
 
-            <div class="timeline-item">
-              <div class="timeline-dot"></div>
-              <div class="timeline-card">
-                <div class="timeline-role">Full-Stack Web & Mobile Developer</div>
-                <div class="timeline-company">Academic & Freelance Software Development</div>
-                <span class="timeline-date">2024 – Present</span>
-                <p class="timeline-desc">
-                  Engineered 10+ software projects including Final Year Virtual Dress Room (3-tier Flutter, Laravel, RunPod GPU AI system), Library Management, and Custom Web Integrations.
-                </p>
-              </div>
-            </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-role">Web Design & Development Intern (Remote)</div>
+            <div class="timeline-company">TechnoHacks Solutions Pvt. Ltd.</div>
+            <span class="timeline-date">08 May – 07 Jun 2025</span>
+            <p class="timeline-desc">
+              Worked remotely on real-world web design and development tasks as part of a structured internship program. Applied HTML, CSS, and JavaScript to refine functional web interfaces and optimize cross-browser responsive layouts.
+            </p>
           </div>
         </div>
 
-        <!-- Certifications -->
-        <div>
-          <h3 class="timeline-title">
-            <i class="fa-solid fa-award"></i> Training & Certifications
-          </h3>
-          <div class="certs-grid">
-            <div class="cert-card">
-              <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
-              <div class="cert-info">
-                <h4>Foundations of Cybersecurity</h4>
-                <p>Issued by: Google via Coursera</p>
-              </div>
-            </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-role">Full-Stack Web & Mobile Developer</div>
+            <div class="timeline-company">Academic & Freelance Software Development</div>
+            <span class="timeline-date">2024 – Present</span>
+            <p class="timeline-desc">
+              Engineered 10+ software projects including Final Year Virtual Dress Room (3-tier Flutter, Laravel, RunPod GPU AI system), Library Management, and Custom Web Integrations.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-            <div class="cert-card">
-              <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
-              <div class="cert-info">
-                <h4>Foundations of Digital Marketing & E-commerce</h4>
-                <p>Issued by: Google via Coursera</p>
-              </div>
-            </div>
+  <!-- Education Section -->
+  <section id="education" class="education-section">
+    <div class="container">
+      <h2 class="section-title">Academic <span class="gradient-text">Education</span></h2>
+      <p class="section-subtitle">Degree credentials, CGPA performance, and core computer science coursework</p>
 
-            <div class="cert-card">
-              <div class="cert-icon"><i class="fa-solid fa-brain"></i></div>
-              <div class="cert-info">
-                <h4>AI for Beginners</h4>
-                <p>Issued by: HP LIFE (Apr 2025)</p>
-              </div>
-            </div>
+      <div class="edu-card">
+        <div class="edu-header">
+          <div>
+            <div class="edu-degree">Bachelor of Science in Information Technology (BSIT)</div>
+            <div class="edu-uni"><i class="fa-solid fa-university" style="margin-right: 8px;"></i> Baba Guru Nanak University, Nankana Sahib</div>
+            <div style="font-size: 0.9rem; color: var(--text-muted); margin-top: 4px;">Duration: 2022 – 2026</div>
+          </div>
+          <div class="edu-badge-cgpa">
+            CGPA: 3.63 / 4.00
+          </div>
+        </div>
 
-            <div class="cert-card">
-              <div class="cert-icon"><i class="fa-solid fa-shield-halved"></i></div>
-              <div class="cert-info">
-                <h4>Cybersecurity Awareness</h4>
-                <p>Issued by: HP LIFE (May 2025)</p>
-              </div>
-            </div>
+        <div style="margin-top: 20px;">
+          <h4 style="font-size: 1.1rem; color: var(--text-heading); margin-bottom: 12px;">
+            <i class="fa-solid fa-book-bookmark" style="color: var(--accent-purple); margin-right: 8px;"></i> Relevant Coursework
+          </h4>
+          <div class="coursework-grid">
+            <span class="course-pill"><i class="fa-solid fa-brain" style="color: var(--accent-purple); margin-right: 6px;"></i> Artificial Intelligence</span>
+            <span class="course-pill"><i class="fa-solid fa-robot" style="color: var(--accent-cyan); margin-right: 6px;"></i> Machine Learning</span>
+            <span class="course-pill"><i class="fa-solid fa-database" style="color: var(--accent-green); margin-right: 6px;"></i> Database Systems</span>
+            <span class="course-pill"><i class="fa-solid fa-code" style="color: var(--accent-amber); margin-right: 6px;"></i> Web Development</span>
+            <span class="course-pill"><i class="fa-solid fa-mobile-screen" style="color: var(--accent-pink); margin-right: 6px;"></i> Mobile App Development</span>
+            <span class="course-pill"><i class="fa-solid fa-diagram-project" style="color: var(--accent-indigo); margin-right: 6px;"></i> Software Engineering</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-            <div class="cert-card">
-              <div class="cert-icon"><i class="fa-solid fa-file-powerpoint"></i></div>
-              <div class="cert-info">
-                <h4>MS Office Course (Word, Excel, PowerPoint)</h4>
-                <p>Productivity Suite Certification</p>
-              </div>
-            </div>
+  <!-- Certificates Section -->
+  <section id="certificates" class="certificates-section">
+    <div class="container">
+      <h2 class="section-title">Certifications & <span class="gradient-text">Training</span></h2>
+      <p class="section-subtitle">Verified professional courses and technical skill certifications</p>
+
+      <div class="certs-grid">
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
+          <div class="cert-info">
+            <h4 style="font-size: 1.05rem; color: var(--text-heading);">Foundations of Cybersecurity</h4>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Issued by: Google via Coursera</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
+          <div class="cert-info">
+            <h4 style="font-size: 1.05rem; color: var(--text-heading);">Digital Marketing & E-commerce</h4>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Issued by: Google via Coursera</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fa-solid fa-brain"></i></div>
+          <div class="cert-info">
+            <h4 style="font-size: 1.05rem; color: var(--text-heading);">AI for Beginners</h4>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Issued by: HP LIFE (Apr 2025)</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <div class="cert-info">
+            <h4 style="font-size: 1.05rem; color: var(--text-heading);">Cybersecurity Awareness</h4>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Issued by: HP LIFE (May 2025)</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon"><i class="fa-solid fa-file-powerpoint"></i></div>
+          <div class="cert-info">
+            <h4 style="font-size: 1.05rem; color: var(--text-heading);">MS Office Certification Suite</h4>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Word, Excel, PowerPoint</p>
           </div>
         </div>
       </div>
