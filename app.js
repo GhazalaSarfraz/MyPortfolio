@@ -685,7 +685,7 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
             <div style="font-size: 0.9rem; color: var(--text-muted);">Baba Guru Nanak University, Nankana Sahib (2022 – 2026)</div>
             <div style="font-size: 0.86rem; color: var(--text-main); margin-top: 4px;">
-              <em>Relevant Coursework:</em> Artificial Intelligence, Machine Learning, Database Systems, Web Development, Mobile App Development, Software Engineering.
+              <em>Relevant Coursework:</em> Artificial Intelligence, Machine Learning, Data Structures & Algorithms, Object Oriented Programming (OOP), Database Systems, Web Development, Mobile App Development, Software Engineering, Cybersecurity, Information Security.
             </div>
           </div>
 
