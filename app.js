@@ -1,4 +1,4 @@
-// Ghazala Sarfraz Ultra Portfolio - JavaScript Logic & Complete Printable CV Builder
+// Ghazala Sarfraz Ultra Portfolio - JavaScript Logic & Direct Email Handler
 document.addEventListener('DOMContentLoaded', () => {
 
   // --- Preloader Dismissal ---
@@ -13,10 +13,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const typewriterText = document.getElementById('typewriter-target');
   if (typewriterText) {
     const titles = [
-      'AI / ML Engineer',
       'Full-Stack Web & Mobile Engineer',
-      'Flutter & Laravel Solutions Specialist',
-      'REST API & Cloud Architecture Developer'
+      'Flutter Mobile App Developer',
+      'Laravel Web Platform Architect',
+      'REST API & Database Systems Specialist'
     ];
     let titleIndex = 0;
     let charIndex = 0;
@@ -663,12 +663,12 @@ document.addEventListener('DOMContentLoaded', () => {
             <div style="flex-grow: 1;">
               <h1 style="font-size: 2.2rem; margin-bottom: 4px; font-family: 'Syne', sans-serif;" class="gradient-text">Ghazala Sarfraz</h1>
               <div style="font-size: 1.15rem; color: var(--accent-cyan); font-weight: 700; margin-bottom: 8px;">
-                AI / ML Engineer | Full-Stack Software Developer
+                Full-Stack Web & Mobile Engineer
               </div>
               <div style="font-size: 0.88rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 4px;">
                 <span><i class="fa-solid fa-envelope" style="color: var(--accent-purple);"></i> ghazalawattoo123@gmail.com</span>
                 <span><i class="fa-brands fa-linkedin" style="color: var(--accent-cyan);"></i> linkedin.com/in/ghazala-sarfraz</span>
-                <span><i class="fa-brands fa-github" style="color: #fff;"></i> github.com/GhazalaSarfraz</span>
+                <span><i class="fa-brands fa-github"></i> github.com/GhazalaSarfraz</span>
                 <span><i class="fa-solid fa-location-dot" style="color: var(--accent-pink);"></i> Remote & Onsite Available</span>
               </div>
             </div>
@@ -680,7 +680,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <i class="fa-solid fa-user-gear"></i> Professional Executive Summary
             </h3>
             <p style="font-size: 0.94rem; color: var(--text-main); line-height: 1.6;">
-              Results-driven <strong>AI / ML Engineer & Full-Stack Developer</strong> with hands-on experience designing machine learning pipelines, cross-platform Flutter mobile applications, Laravel PHP web platforms, RESTful APIs, and cloud GPU inference servers (RunPod RTX 3090). Architect of 10+ production-grade software solutions with strong problem-solving skills, clean code principles, and database management expertise.
+              Results-driven <strong>Full-Stack Web & Mobile Engineer</strong> specializing in cross-platform Flutter mobile applications, Laravel PHP web platforms, RESTful APIs, and database architecture. Creator of 10+ production-grade software solutions with strong problem-solving skills, clean code principles, and database management expertise.
             </p>
           </div>
 
@@ -690,10 +690,9 @@ document.addEventListener('DOMContentLoaded', () => {
               <i class="fa-solid fa-laptop-code"></i> Technical Competencies & Tech Stack
             </h3>
             <div style="font-size: 0.92rem; color: var(--text-main); line-height: 1.8;">
-              • <strong>AI / ML & Cloud GPU:</strong> Python, PyTorch, RunPod GPU (NVIDIA RTX 3090), Machine Learning Models, Jupyter Notebook, FastAPI, cPanel Hosting.<br>
               • <strong>Mobile & Web Development:</strong> Flutter, Dart, Laravel (PHP), React.js, Node.js, JavaScript, HTML5, CSS3.<br>
               • <strong>Databases & APIs:</strong> MySQL, SQLite, Oracle DB, Firebase Firestore, RESTful APIs, Postman Integration.<br>
-              • <strong>Software Engineering Tools:</strong> Git, GitHub, Version Control, Debugging, Android Studio, VS Code.
+              • <strong>Cloud & Tools:</strong> cPanel Hosting, Git, GitHub, Version Control, Debugging, Android Studio, VS Code.
             </div>
           </div>
 
@@ -742,10 +741,10 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
             <div>
               <div style="display: flex; justify-content: space-between; flex-wrap: wrap;">
-                <strong style="font-size: 0.98rem;">AI / ML, Web & Mobile Developer</strong>
+                <strong style="font-size: 0.98rem;">Full-Stack Web & Mobile Developer</strong>
                 <span style="font-size: 0.85rem; color: var(--accent-cyan); font-weight: 600;">Academic & Freelance (2024 – Present)</span>
               </div>
-              <div style="font-size: 0.88rem; color: var(--text-muted);">Engineered 10+ production applications spanning Flutter mobile apps, Laravel web portals, REST APIs, and RunPod GPU AI inference servers.</div>
+              <div style="font-size: 0.88rem; color: var(--text-muted);">Engineered 10+ production applications spanning Flutter mobile apps, Laravel web portals, REST APIs, and database systems.</div>
             </div>
           </div>
 
