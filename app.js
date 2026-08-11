@@ -200,6 +200,42 @@ document.addEventListener('DOMContentLoaded', () => {
   // --- Projects Data Registry ---
   const projectsData = [
     {
+      id: 'wrist-and-wonder',
+      title: 'Wrist & Wonder — Luxury E-Commerce Platform',
+      category: 'cloud-db',
+      type: 'Full-Stack E-Commerce',
+      github: 'https://github.com/GhazalaSarfraz/wrist_and_wonder-',
+      image: 'assets/images/wrist_and_wonder.jpg',
+      tech: ['Laravel 11', 'JavaScript (SPA)', 'MySQL', 'PHP', 'EasyPaisa API', 'CSS3'],
+      shortDesc: 'Full-stack jewelry e-commerce platform with single-page architecture, EasyPaisa/JazzCash advance payments, and interactive admin dashboard.',
+      fullDesc: 'Wrist & Wonder is a full-stack luxury jewelry e-commerce platform built for online retail. Features a responsive SPA frontend with dynamic URL hash routing, custom cart with selective item checkout, manual payment proof (EasyPaisa/JazzCash) upload, and an admin dashboard for order status tracking, sales metrics, and slip verifications.',
+      architecture: [
+        {
+          name: '1️⃣ SPA Frontend Interface (/index.html, /app.js, /styles.css)',
+          tech: 'Vanilla HTML5, CSS3 (Custom Dark & Gold Theme), JavaScript (ES6+)',
+          desc: 'Single Page Application featuring dynamic URL hash routing, state management, shopping cart, wishlist synchronization, and responsive design.'
+        },
+        {
+          name: '2️⃣ Laravel REST API Backend (/laravel-backend)',
+          tech: 'Laravel 11, PHP 8.2+, MySQL 8',
+          desc: 'Handles secure user authentication (Login/Register with bcrypt hashing), product catalog management, order processing, status updates, and payment slip upload handling.'
+        },
+        {
+          name: '3️⃣ Order & Payment Verification Engine',
+          tech: 'MySQL Database, Image Storage',
+          desc: 'Manages half-advance & full-payment order workflows, EasyPaisa transaction ID validation, slip image uploads, and visual order delivery status steppers.'
+        }
+      ],
+      features: [
+        'Complete product catalog with live search & size selection',
+        'User authentication (Login/Register) with user-scoped order tracking',
+        'Shopping cart with selective checkout & item-based shipping calculator',
+        'EasyPaisa & JazzCash half-advance payment proof upload system',
+        'Interactive Order Tracker with visual delivery steppers (Pending → Shipped → Delivered)',
+        'Full Admin Dashboard for order status updates, revenue metrics, and slip verifications'
+      ]
+    },
+    {
       id: 'dress-room',
       title: 'Virtual Dress Room (FYP)',
       category: 'ai-ar',
@@ -777,19 +813,25 @@ document.addEventListener('DOMContentLoaded', () => {
               </div>
             </div>
             <div style="margin-bottom: 10px;">
-              <strong style="color: var(--accent-cyan); font-size: 0.98rem;">2. Prayer App (Islamic Mobile Suite)</strong>
+              <strong style="color: var(--accent-cyan); font-size: 0.98rem;">2. Wrist & Wonder (Full-Stack E-Commerce Platform)</strong>
+              <div style="font-size: 0.88rem; color: var(--text-muted);">
+                Engineered a luxury jewelry e-commerce SPA with Laravel 11 REST API, MySQL 8, EasyPaisa half-advance payment proof uploads, and full Admin Dashboard.
+              </div>
+            </div>
+            <div style="margin-bottom: 10px;">
+              <strong style="color: var(--accent-cyan); font-size: 0.98rem;">3. Prayer App (Islamic Mobile Suite)</strong>
               <div style="font-size: 0.88rem; color: var(--text-muted);">
                 Built with Flutter, Firebase, & Google Maps API. Features GPS prayer schedules, monthly calendar, digital Qibla compass, and nearby mosque locator.
               </div>
             </div>
             <div style="margin-bottom: 10px;">
-              <strong style="color: var(--accent-cyan); font-size: 0.98rem;">3. Library Management System</strong>
+              <strong style="color: var(--accent-cyan); font-size: 0.98rem;">4. Library Management System</strong>
               <div style="font-size: 0.88rem; color: var(--text-muted);">
                 Full-Stack management system with dual Student & Admin portals, book issuance tracking, and MySQL database CRUD operations.
               </div>
             </div>
             <div style="margin-bottom: 10px;">
-              <strong style="color: var(--accent-cyan); font-size: 0.98rem;">4. Location Tracker, Expense Tracker, Ecommerce & Biometric Security Apps</strong>
+              <strong style="color: var(--accent-cyan); font-size: 0.98rem;">5. Location Tracker, Expense Tracker, Ecommerce & Biometric Security Apps</strong>
               <div style="font-size: 0.88rem; color: var(--text-muted);">
                 Engineered responsive mobile applications with SQLite local databases, live GPS route overlays, and local hardware fingerprint authentication.
               </div>
