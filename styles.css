@@ -491,6 +491,7 @@ h1, h2, h3, h4 {
 }
 .tb-1 { top: -15px; left: -25px; }
 .tb-2 { bottom: 15px; right: -30px; }
+.tb-3 { bottom: -22px; left: -10px; }
 
 /* About Section */
 .about { padding: 90px 0; }

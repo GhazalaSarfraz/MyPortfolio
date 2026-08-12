@@ -35,7 +35,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const titles = [
       'Full-Stack Web & Mobile Engineer',
       'Flutter Mobile App Developer',
+      'AI & ML Developer (Virtual Try-On)',
       'Laravel Web Platform Architect',
+      'RunPod GPU Cloud & AI Specialist',
       'REST API & Database Systems Specialist'
     ];
     let titleIndex = 0;
@@ -908,12 +910,37 @@ document.addEventListener('DOMContentLoaded', () => {
       '<i class="fa-solid fa-moon"></i>';
   }
 
-  // --- Contact Form ---
+  // --- Contact Form Handler ---
   if (contactForm) {
     contactForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      const name = document.getElementById('form-name').value;
-      showToast(`Thank you, ${name}! Your message has been sent to ghazalawattoo123@gmail.com`);
+      const name = document.getElementById('form-name')?.value || 'Guest';
+      const email = document.getElementById('form-email')?.value || '';
+      const subject = document.getElementById('form-subject')?.value || 'Portfolio Inquiry';
+      const message = document.getElementById('form-message')?.value || '';
+
+      // 1. Display prominent on-screen feedback banner inside the form
+      let statusDiv = document.getElementById('form-status-msg');
+      if (!statusDiv) {
+        statusDiv = document.createElement('div');
+        statusDiv.id = 'form-status-msg';
+        statusDiv.style.cssText = 'padding: 14px 18px; margin-top: 18px; border-radius: 10px; background: rgba(16, 185, 129, 0.15); border: 1px solid #10b981; color: #34d399; font-size: 0.95rem; text-align: center; display: flex; align-items: center; justify-content: center; gap: 10px; font-weight: 600; box-shadow: 0 4px 15px rgba(16, 185, 129, 0.2);';
+        contactForm.appendChild(statusDiv);
+      }
+      statusDiv.innerHTML = `<i class="fa-solid fa-circle-check" style="font-size: 1.3rem;"></i> Successfully contacted Ghazala! Opening your email client to dispatch message...`;
+
+      // 2. Toast notification
+      showToast(`Successfully contacted Ghazala! Thank you, ${name}.`);
+
+      // 3. Launch Gmail / Mailto prefilled with Ghazala's email so the message is actually delivered
+      const emailTarget = 'ghazalawattoo123@gmail.com';
+      const mailBody = `Hello Ghazala,\n\n${message}\n\n-------------------------\nSender Name: ${name}\nSender Email: ${email}`;
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(emailTarget)}&su=${encodeURIComponent(subject + ' - ' + name)}&body=${encodeURIComponent(mailBody)}`;
+      
+      setTimeout(() => {
+        window.open(gmailUrl, '_blank', 'noopener,noreferrer');
+      }, 300);
+
       contactForm.reset();
     });
   }
