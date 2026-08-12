@@ -206,7 +206,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Wrist & Wonder — Luxury E-Commerce Platform',
       category: 'cloud-db',
       type: 'Full-Stack E-Commerce',
-      github: 'https://github.com/GhazalaSarfraz/wrist_and_wonder-',
+      github: 'https://github.com/GhazalaSarfraz/wrist_and_wonder',
       image: 'assets/images/wrist_and_wonder.jpg',
       tech: ['Laravel 11', 'JavaScript (SPA)', 'MySQL', 'PHP', 'EasyPaisa API', 'CSS3'],
       shortDesc: 'Full-stack jewelry e-commerce platform with single-page architecture, EasyPaisa/JazzCash advance payments, and interactive admin dashboard.',
