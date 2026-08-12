@@ -1353,15 +1353,23 @@ footer {
 
 /* --- PRINT & DOWNLOAD CV STYLING --- */
 @media print {
-  body {
+  @page {
+    size: A4 portrait;
+    margin: 10mm 15mm;
+  }
+  html, body {
     background: #ffffff !important;
     color: #0f172a !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
   }
   .navbar, footer, #particles-canvas, .bg-glow-1, .bg-glow-2, #hero, #about, #skills, #projects, #experience, #education, #certificates, #contact, .modal-close-btn, .cv-no-print {
     display: none !important;
   }
   .modal-overlay {
-    position: relative !important;
+    position: static !important;
     background: none !important;
     opacity: 1 !important;
     pointer-events: auto !important;
@@ -1378,13 +1386,26 @@ footer {
   .cv-document {
     color: #0f172a !important;
     background: #ffffff !important;
+    padding: 0 !important;
   }
-  .cv-document h1, .cv-document h2, .cv-document h3, .cv-document h4 {
+  .cv-document h1 {
+    color: #0f172a !important;
+    background: none !important;
+    -webkit-text-fill-color: #0f172a !important;
+  }
+  .cv-document h2, .cv-document h3, .cv-document h4 {
     color: #0f172a !important;
   }
+  .cv-document strong {
+    color: #0f172a !important;
+  }
+  .cv-document div, .cv-document span, .cv-document p, .cv-document li {
+    color: #334155 !important;
+  }
   .cv-section-title {
-    border-bottom: 2px solid #8b5cf6 !important;
-    color: #8b5cf6 !important;
+    border-bottom: 2px solid #7c3aed !important;
+    color: #7c3aed !important;
+    font-weight: 800 !important;
   }
 }
 
