@@ -1,5 +1,5 @@
 // Ghazala Sarfraz Ultra Portfolio - JavaScript Logic & Direct Email Handler
-document.addEventListener('DOMContentLoaded', () => {
+function initPortfolio() {
 
   // --- Preloader Dismissal ---
   const preloader = document.getElementById('preloader');
@@ -9,33 +9,33 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 900);
   }
 
-  // --- IntersectionObserver Scroll Reveal Animations ---
+  // --- Scroll Reveal Animations ---
   const revealElements = document.querySelectorAll('.reveal-on-scroll');
   const staggerContainers = document.querySelectorAll('.stagger-container');
 
-  const observerOptions = {
-    threshold: 0.15,
-    rootMargin: '0px 0px -50px 0px'
-  };
+  revealElements.forEach(el => el.classList.add('revealed'));
+  staggerContainers.forEach(el => el.classList.add('revealed'));
 
-  const scrollObserver = new IntersectionObserver((entries, observer) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('revealed');
-      }
-    });
-  }, observerOptions);
+  if ('IntersectionObserver' in window) {
+    const scrollObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+        }
+      });
+    }, { threshold: 0.05 });
 
-  revealElements.forEach(el => scrollObserver.observe(el));
-  staggerContainers.forEach(el => scrollObserver.observe(el));
+    revealElements.forEach(el => scrollObserver.observe(el));
+    staggerContainers.forEach(el => scrollObserver.observe(el));
+  }
 
   // --- Typewriter Animated Subtitles ---
   const typewriterText = document.getElementById('typewriter-target');
   if (typewriterText) {
     const titles = [
-      'Full-Stack Web & Mobile Engineer',
+      'Full-Stack Developer',
       'Flutter Mobile App Developer',
-      'AI & ML Developer (Virtual Try-On)',
+      'AI & ML Developer',
       'Laravel Web Platform Architect',
       'RunPod GPU Cloud & AI Specialist',
       'REST API & Database Systems Specialist'
@@ -632,12 +632,16 @@ document.addEventListener('DOMContentLoaded', () => {
       projectsGrid.appendChild(card);
     });
 
-    document.querySelectorAll('.view-details-btn').forEach(btn => {
-      btn.addEventListener('click', (e) => {
-        const projId = e.currentTarget.getAttribute('data-id');
-        openProjectModal(projId);
+    function bindDetailButtons() {
+      document.querySelectorAll('.view-details-btn').forEach(btn => {
+        btn.onclick = (e) => {
+          const projId = e.currentTarget.getAttribute('data-id');
+          openProjectModal(projId);
+        };
       });
-    });
+    }
+
+    bindDetailButtons();
   }
 
   renderProjects(projectsData);
@@ -965,4 +969,10 @@ document.addEventListener('DOMContentLoaded', () => {
       toast.remove();
     }, 4500);
   }
-});
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initPortfolio);
+} else {
+  initPortfolio();
+}
